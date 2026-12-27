@@ -1,0 +1,112 @@
+===========================================================================
+FIUS PROJECT - STAGE 6B CORRECTED MODEL TRAINING
+===========================================================================
+Execution date: 2026-12-21 22:33:48.577576
+Input folder: D:\Individual_Project\ML_Dataset_Splitting\Corrected_Split
+Output folder: D:\Individual_Project\ML_Model_Training_Corrected
+Training signals: 11500
+Validation signals: 2500
+Testing signals: 2500
+Training: 23 recordings; detected=19, not detected=4
+Validation: 5 recordings; detected=4, not detected=1
+Testing: 5 recordings; detected=4, not detected=1
+Recording group separation: PASS
+Models defined: 10
+
+STARTING FOUR-FOLD GROUPED CROSS-VALIDATION
+Cross-validation: Logistic Regression
+Cross-validation: KNN
+Cross-validation: SVM
+Cross-validation: Decision Tree
+Cross-validation: Random Forest
+Cross-validation: Extra Trees
+Cross-validation: Gaussian Naive Bayes
+Cross-validation: MLP
+Cross-validation: Gradient Boosting
+Cross-validation: XGBoost
+\nSAVING TRAINING OUT-OF-FOLD PREDICTIONS
+Training OOF predictions saved: 115000 rows
+Training OOF recording summaries saved: 230 rows
+Training OOF file: D:\Individual_Project\ML_Model_Training_Corrected\Training_Out_of_Fold_Predictions_All_Models.csv
+
+TRAINING ALL TEN MODELS
+Training: Logistic Regression
+Training: KNN
+Training: SVM
+Training: Decision Tree
+Training: Random Forest
+Training: Extra Trees
+Training: Gaussian Naive Bayes
+Training: MLP
+Training: Gradient Boosting
+Training: XGBoost
+
+VALIDATING ALL MODELS
+
+Selected model: Logistic Regression
+
+STARTING INDEPENDENT TEST EVALUATION
+Selected model: Logistic Regression
+
+SELECTED MODEL
+Logistic Regression
+
+INDEPENDENT TEST RESULTS
+ Accuracy  Precision  Recall  F1_Score  Specificity  Balanced_Accuracy  ROC_AUC  TP  FP  TN   FN      Selected_Model  Testing_Signals  Testing_Recordings
+   0.4696   0.760031  0.4925  0.597694        0.378            0.43525 0.396396 985 311 189 1015 Logistic Regression             2500                   5
+
+TESTING DETECTION INTERPRETATION
+Detection_Interpretation  Number_of_Recordings  Percentage_of_Recordings
+         Person Detected                     3                      60.0
+      Partially Detected                     1                      20.0
+     Person Not Detected                     1                      20.0
+
+FINAL VALIDATION
+                                                     Check Status                                                                                           Details
+                                   Training dataset loaded   PASS                                                                                     11500 signals
+                                 Validation dataset loaded   PASS                                                                                      2500 signals
+                                    Testing dataset loaded   PASS                                                                                      2500 signals
+                                 12 original features used   PASS                                                                                       12 features
+                                         10 models trained   PASS                                                                                         10 models
+                            Four-fold grouped CV completed   PASS                                                                             40 model-fold results
+                                       No CV group overlap   PASS                                                                            Zero recording overlap
+                      Training OOF prediction file created   PASS D:\Individual_Project\ML_Model_Training_Corrected\Training_Out_of_Fold_Predictions_All_Models.csv
+              Training OOF predictions cover all 10 models   PASS                                                                                         10 models
+             Training OOF predictions contain 115,000 rows   PASS                                                                                       115000 rows
+                     Each model has 11,500 OOF predictions   PASS                                                                  11,500 OOF predictions per model
+Training OOF predictions cover all 23 recordings per model   PASS                                                                     23 recording groups per model
+              No duplicate training OOF signal predictions   PASS                                                                                  0 duplicate rows
+        Training OOF signal numbers remain within 1 to 500   PASS                                                               Original signal numbering preserved
+          Training OOF recording summary contains 230 rows   PASS                                                                          230 recording/model rows
+                        All models evaluated on validation   PASS                                                                                         10 models
+                      Best model selected using validation   PASS                                                                               Logistic Regression
+                             Independent testing completed   PASS                                                       Selected model evaluated on testing dataset
+                         Both reference classes in testing   PASS                                                      Both Person Detected and Person Not Detected
+                             Testing predictions generated   PASS                                                                                  2500 predictions
+                       Testing recording results generated   PASS                                                                                      5 recordings
+                          Testing interpretation generated   PASS                                                            Detection interpretation column exists
+                  Testing interpretation summary generated   PASS                                                     Three interpretation categories accounted for
+                Zero and missing percentage interpretation   PASS                                              Zero and missing percentages are Person Not Detected
+                           Below 15 percent interpretation   PASS                                                       Positive reference with percentage below 15
+                                 15 percent interpretation   PASS                                                                     15 percent is Person Detected
+                         Negative reference interpretation   PASS                                                    Negative reference remains Person Not Detected
+                                   10 trained models saved   PASS                                                                                          10 files
+                                    Excel workbook created   PASS           D:\Individual_Project\ML_Model_Training_Corrected\Stage_6B_Complete_Results_Tables.xlsx
+                          Overall comparison graph created   PASS                                                                               Overall model graph
+                            Cross-validation graph created   PASS                                                                            Cross-validation graph
+                             Four parameter graphs created   PASS                                                             Distance, Angle, Velocity and Objects
+                           Four parameter heatmaps created   PASS                                                                                     Four heatmaps
+                             Four recording graphs created   PASS                                                                             Four recording graphs
+                  10 validation confusion matrices created   PASS                                                                             10 confusion matrices
+                          Testing confusion matrix created   PASS                                                                     Selected model testing matrix
+                      Testing interpretation graph created   PASS                                                                      Testing interpretation graph
+                            15 report-ready tables created   PASS                                                                                   19 table images
+                             Report-ready graphs generated   PASS                                                                                   31 graph images
+
+STAGE 6B COMPLETED
+Training OOF predictions: D:\Individual_Project\ML_Model_Training_Corrected\Training_Out_of_Fold_Predictions_All_Models.csv
+Training OOF recording summary: D:\Individual_Project\ML_Model_Training_Corrected\Training_Out_of_Fold_Recording_Summary_All_Models.csv
+Output directory: D:\Individual_Project\ML_Model_Training_Corrected
+Graphs: D:\Individual_Project\ML_Model_Training_Corrected\Final_Results_Graphs
+Table images: D:\Individual_Project\ML_Model_Training_Corrected\Final_Results_Graphs\Report_Ready_Tables
+Excel workbook: D:\Individual_Project\ML_Model_Training_Corrected\Stage_6B_Complete_Results_Tables.xlsx

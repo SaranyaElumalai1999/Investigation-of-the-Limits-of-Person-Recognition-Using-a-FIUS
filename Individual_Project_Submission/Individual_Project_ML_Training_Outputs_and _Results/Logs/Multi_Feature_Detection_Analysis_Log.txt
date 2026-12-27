@@ -1,0 +1,27 @@
+FIUS MULTI-FEATURE DETECTION SCORE ANALYSIS LOG
+===========================================================================
+
+[2026-12-21 21:42:57] Loading feature dataset: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+[2026-12-21 21:42:57] Distance: 8 recordings, 4000 signals validated.
+[2026-12-21 21:42:57] Angle: 8 recordings, 4000 signals validated.
+[2026-12-21 21:42:57] Velocity: 5 recordings, 2500 signals validated.
+[2026-12-21 21:42:57] Objects: 8 recordings, 4000 signals validated.
+[2026-12-21 21:42:57] Empty_Space: 2 recordings, 1000 signals validated.
+[2026-12-21 21:42:57] Object_Only: 2 recordings, 1000 signals validated.
+[2026-12-21 21:42:57] Person-present signals: 14500
+[2026-12-21 21:42:57] Control signals: 2000
+[2026-12-21 21:42:57] Control feature reference values calculated.
+[2026-12-21 21:42:57] Control median score: 0.003330
+[2026-12-21 21:42:57] Control 95th percentile score: 2.053064
+[2026-12-21 21:42:58] Signal-wise multi-feature scores saved.
+[2026-12-21 21:43:00] ===========================================================================
+[2026-12-21 21:43:00] MULTI-FEATURE DETECTION SCORE ANALYSIS COMPLETED SUCCESSFULLY.
+[2026-12-21 21:43:00] Total recordings analysed: 33
+[2026-12-21 21:43:00] Total signals analysed: 16500
+[2026-12-21 21:43:00] Features combined: 5
+[2026-12-21 21:43:00] Recording-wise summaries: 33
+[2026-12-21 21:43:00] Dataset-wise summaries: 6
+[2026-12-21 21:43:00] Control score 95th percentile: 2.05306351
+[2026-12-21 21:43:00] Execution time: 2.91 seconds
+[2026-12-21 21:43:00] Report saved: D:\Individual_Project\Multi_Feature_Detection_Analysis\Multi_Feature_Detection_Analysis_Report.txt
+[2026-12-21 21:43:00] ===========================================================================

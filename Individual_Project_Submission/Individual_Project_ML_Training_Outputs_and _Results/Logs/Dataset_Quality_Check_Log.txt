@@ -1,0 +1,13 @@
+
+===========================================================================
+STAGE 5E – FINAL DATASET QUALITY CHECK
+===========================================================================
+[2026-12-21 22:29:24] Starting Stage 5E – Final Dataset Quality Check.
+[2026-12-21 22:29:24] Dataset loaded successfully: D:\Individual_Project\ML_Dataset_Preparation\Complete_Labelled_ML_Dataset.csv
+[2026-12-21 22:29:24] Dataset rows: 16500
+[2026-12-21 22:29:24] Dataset columns: 20
+[2026-12-21 22:29:24] All required identifier, feature, target and group columns are present.
+[2026-12-21 22:29:24] Quality checks passed: 16
+[2026-12-21 22:29:24] Quality checks failed: 0
+[2026-12-21 22:29:24] Report saved: D:\Individual_Project\ML_Dataset_Quality_Check\Dataset_Quality_Check_Report.txt
+[2026-12-21 22:29:24] Output folder: D:\Individual_Project\ML_Dataset_Quality_Check

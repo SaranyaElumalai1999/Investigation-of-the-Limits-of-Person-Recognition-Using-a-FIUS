@@ -1,0 +1,88 @@
+FIUS FEATURE BAR GRAPH GENERATION LOG
+=================================================================
+
+[2026-12-21 21:26:47] Starting bar graph generation from extracted features.
+[2026-12-21 21:26:47] Expected total recordings: 33
+[2026-12-21 21:26:47] Expected total signals: 16500
+[2026-12-21 21:26:47] Expected total graphs: 54
+[2026-12-21 21:26:47] ------------------------------------------------------------
+[2026-12-21 21:26:47] Processing parameter: Distance
+[2026-12-21 21:26:48] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Time_Mean_Bar_Graph.png
+[2026-12-21 21:26:48] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Time_Standard_Deviation_Bar_Graph.png
+[2026-12-21 21:26:48] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Time_RMS_Bar_Graph.png
+[2026-12-21 21:26:49] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Time_Peak_to_Peak_Bar_Graph.png
+[2026-12-21 21:26:49] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Dominant_Frequency_Hz_Bar_Graph.png
+[2026-12-21 21:26:50] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Spectral_Energy_Bar_Graph.png
+[2026-12-21 21:26:50] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Spectral_Centroid_Hz_Bar_Graph.png
+[2026-12-21 21:26:50] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Mean_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:26:51] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Distance\Peak_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:26:51] Distance completed: 8 recordings, 4000 feature rows, 9 graphs.
+[2026-12-21 21:26:51] ------------------------------------------------------------
+[2026-12-21 21:26:51] Processing parameter: Angle
+[2026-12-21 21:26:51] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Time_Mean_Bar_Graph.png
+[2026-12-21 21:26:52] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Time_Standard_Deviation_Bar_Graph.png
+[2026-12-21 21:26:52] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Time_RMS_Bar_Graph.png
+[2026-12-21 21:26:52] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Time_Peak_to_Peak_Bar_Graph.png
+[2026-12-21 21:26:53] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Dominant_Frequency_Hz_Bar_Graph.png
+[2026-12-21 21:26:53] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Spectral_Energy_Bar_Graph.png
+[2026-12-21 21:26:54] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Spectral_Centroid_Hz_Bar_Graph.png
+[2026-12-21 21:26:54] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Mean_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:26:54] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Angle\Peak_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:26:54] Angle completed: 8 recordings, 4000 feature rows, 9 graphs.
+[2026-12-21 21:26:54] ------------------------------------------------------------
+[2026-12-21 21:26:54] Processing parameter: Velocity
+[2026-12-21 21:26:55] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Time_Mean_Bar_Graph.png
+[2026-12-21 21:26:55] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Time_Standard_Deviation_Bar_Graph.png
+[2026-12-21 21:26:55] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Time_RMS_Bar_Graph.png
+[2026-12-21 21:26:56] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Time_Peak_to_Peak_Bar_Graph.png
+[2026-12-21 21:26:56] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Dominant_Frequency_Hz_Bar_Graph.png
+[2026-12-21 21:26:56] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Spectral_Energy_Bar_Graph.png
+[2026-12-21 21:26:57] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Spectral_Centroid_Hz_Bar_Graph.png
+[2026-12-21 21:26:57] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Mean_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:26:58] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Velocity\Peak_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:26:58] Velocity completed: 5 recordings, 2500 feature rows, 9 graphs.
+[2026-12-21 21:26:58] ------------------------------------------------------------
+[2026-12-21 21:26:58] Processing parameter: Objects
+[2026-12-21 21:26:58] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Time_Mean_Bar_Graph.png
+[2026-12-21 21:26:58] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Time_Standard_Deviation_Bar_Graph.png
+[2026-12-21 21:26:59] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Time_RMS_Bar_Graph.png
+[2026-12-21 21:26:59] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Time_Peak_to_Peak_Bar_Graph.png
+[2026-12-21 21:27:00] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Dominant_Frequency_Hz_Bar_Graph.png
+[2026-12-21 21:27:00] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Spectral_Energy_Bar_Graph.png
+[2026-12-21 21:27:00] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Spectral_Centroid_Hz_Bar_Graph.png
+[2026-12-21 21:27:01] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Mean_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:27:01] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Objects\Peak_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:27:01] Objects completed: 8 recordings, 4000 feature rows, 9 graphs.
+[2026-12-21 21:27:01] ------------------------------------------------------------
+[2026-12-21 21:27:01] Processing parameter: Empty_Space
+[2026-12-21 21:27:02] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Time_Mean_Bar_Graph.png
+[2026-12-21 21:27:02] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Time_Standard_Deviation_Bar_Graph.png
+[2026-12-21 21:27:02] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Time_RMS_Bar_Graph.png
+[2026-12-21 21:27:02] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Time_Peak_to_Peak_Bar_Graph.png
+[2026-12-21 21:27:03] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Dominant_Frequency_Hz_Bar_Graph.png
+[2026-12-21 21:27:03] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Spectral_Energy_Bar_Graph.png
+[2026-12-21 21:27:03] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Spectral_Centroid_Hz_Bar_Graph.png
+[2026-12-21 21:27:04] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Mean_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:27:04] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Empty_Space\Peak_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:27:04] Empty_Space completed: 2 recordings, 1000 feature rows, 9 graphs.
+[2026-12-21 21:27:04] ------------------------------------------------------------
+[2026-12-21 21:27:04] Processing parameter: Object_Only
+[2026-12-21 21:27:04] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Time_Mean_Bar_Graph.png
+[2026-12-21 21:27:05] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Time_Standard_Deviation_Bar_Graph.png
+[2026-12-21 21:27:05] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Time_RMS_Bar_Graph.png
+[2026-12-21 21:27:05] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Time_Peak_to_Peak_Bar_Graph.png
+[2026-12-21 21:27:06] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Dominant_Frequency_Hz_Bar_Graph.png
+[2026-12-21 21:27:06] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Spectral_Energy_Bar_Graph.png
+[2026-12-21 21:27:07] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Spectral_Centroid_Hz_Bar_Graph.png
+[2026-12-21 21:27:07] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Mean_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:27:07] Saved: D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs\Object_Only\Peak_Spectral_Magnitude_Bar_Graph.png
+[2026-12-21 21:27:07] Object_Only completed: 2 recordings, 1000 feature rows, 9 graphs.
+[2026-12-21 21:27:07] ============================================================
+[2026-12-21 21:27:07] BAR GRAPH GENERATION COMPLETED.
+[2026-12-21 21:27:07] Total recordings processed: 33
+[2026-12-21 21:27:07] Total feature rows processed: 16500
+[2026-12-21 21:27:07] Total graphs generated: 54
+[2026-12-21 21:27:07] Expected graphs: 54
+[2026-12-21 21:27:07] Execution time: 19.85 seconds
+[2026-12-21 21:27:07] Report saved: D:\Individual_Project\Feature_Extraction\Feature_Bar_Plot_Report.txt
+[2026-12-21 21:27:07] ============================================================

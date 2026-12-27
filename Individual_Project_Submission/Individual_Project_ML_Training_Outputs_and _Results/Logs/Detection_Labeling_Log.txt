@@ -1,0 +1,27 @@
+FIUS PROVISIONAL DETECTION LABELING LOG
+===========================================================================
+
+[2026-12-21 22:28:22] Loading multi-feature scores: D:\Individual_Project\Multi_Feature_Detection_Analysis\Signal_Wise_Multi_Feature_Scores.csv
+[2026-12-21 22:28:22] Distance: 8 recordings, 4000 signals validated.
+[2026-12-21 22:28:22] Angle: 8 recordings, 4000 signals validated.
+[2026-12-21 22:28:22] Velocity: 5 recordings, 2500 signals validated.
+[2026-12-21 22:28:22] Objects: 8 recordings, 4000 signals validated.
+[2026-12-21 22:28:22] Empty_Space: 2 recordings, 1000 signals validated.
+[2026-12-21 22:28:22] Object_Only: 2 recordings, 1000 signals validated.
+[2026-12-21 22:28:22] Input data and embedded strong-evidence counts validated successfully.
+[2026-12-21 22:28:22] Maximum control recording median (descriptive only): 0.27456105
+[2026-12-21 22:28:22] Updated recording-level provisional labels generated.
+[2026-12-21 22:28:22] Updated signal-level provisional labels generated.
+[2026-12-21 22:28:24] All final validation checks passed.
+[2026-12-21 22:28:24] ===========================================================================
+[2026-12-21 22:28:24] PROVISIONAL DETECTION LABELING COMPLETED SUCCESSFULLY.
+[2026-12-21 22:28:24] Descriptive control reference: 0.27456105
+[2026-12-21 22:28:24] Total recordings labelled: 33
+[2026-12-21 22:28:24] Person Detected recordings: 27
+[2026-12-21 22:28:24] Person Not Detected recordings: 6
+[2026-12-21 22:28:24] Total signals labelled: 16500
+[2026-12-21 22:28:24] Person Detected signals: 13500
+[2026-12-21 22:28:24] Person Not Detected signals: 3000
+[2026-12-21 22:28:24] Execution time: 2.03 seconds
+[2026-12-21 22:28:24] Report saved: D:\Individual_Project\Detection_Labeling\Detection_Labeling_Report.txt
+[2026-12-21 22:28:24] ===========================================================================

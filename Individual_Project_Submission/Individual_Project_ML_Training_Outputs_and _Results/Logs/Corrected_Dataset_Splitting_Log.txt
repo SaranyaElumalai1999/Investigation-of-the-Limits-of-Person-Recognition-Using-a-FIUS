@@ -1,0 +1,28 @@
+======================================================================
+FIUS STAGE 6A - FINAL DATASET SPLIT VALIDATION
+======================================================================
+Execution date: 2026-12-21 22:31:22.199802
+Training: 11500 signals, 23 recordings
+Validation: 2500 signals, 5 recordings
+Testing: 2500 signals, 5 recordings
+
+PARTITION SUMMARY
+ Partition  Total_Signals  Total_Recordings  Detected_Recordings  Not_Detected_Recordings  Detected_Signals  Not_Detected_Signals
+  Training          11500                23                   19                        4              9500                  2000
+Validation           2500                 5                    4                        1              2000                   500
+   Testing           2500                 5                    4                        1              2000                   500
+
+FINAL CHECKS
+                        Check Status
+                33 recordings   PASS
+                16500 signals   PASS
+       23 training recordings   PASS
+      5 validation recordings   PASS
+         5 testing recordings   PASS
+         No recording overlap   PASS
+ All validation checks passed   PASS
+        Four grouped CV folds   PASS
+          No CV group overlap   PASS
+Both classes in every CV fold   PASS
+
+STAGE 6A VALIDATION COMPLETED SUCCESSFULLY

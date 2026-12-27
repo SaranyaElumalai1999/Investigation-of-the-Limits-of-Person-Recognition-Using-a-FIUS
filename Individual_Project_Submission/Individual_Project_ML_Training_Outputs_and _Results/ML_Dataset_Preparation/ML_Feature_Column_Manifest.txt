@@ -1,0 +1,51 @@
+FIUS MACHINE LEARNING FEATURE MANIFEST
+=================================================================
+
+MODEL INPUT FEATURES
+---------------------------------------------
+1. Time_Mean
+2. Time_Standard_Deviation
+3. Time_RMS
+4. Time_Minimum
+5. Time_Maximum
+6. Time_Peak_to_Peak
+7. Time_Absolute_Peak
+8. Dominant_Frequency_Hz
+9. Spectral_Energy
+10. Mean_Spectral_Magnitude
+11. Spectral_Centroid_Hz
+12. Peak_Spectral_Magnitude
+
+TARGET LABEL
+---------------------------------------------
+Person Detected = 1
+Person Not Detected = 0
+
+GROUPING COLUMN
+---------------------------------------------
+Recording_Group_ID
+All 500 signals from the same recording share one group ID.
+
+EXCLUDED FROM MODEL INPUT
+---------------------------------------------
+Parameter
+Recording
+Experimental_Condition
+Signal_Number
+Multi_Feature_Detection_Score
+Robust Z-score features
+
+REASON FOR EXCLUSION
+---------------------------------------------
+The provisional labels were derived using sensor-derived feature evidence.
+The score and its normalized components must not be reused as model inputs.
+Recording and experimental identifiers are retained separately as metadata.
+
+LABEL LIMITATION
+---------------------------------------------
+The target labels are inferred and provisional.
+Distance and Objects use the strong-evidence recording-level rule.
+Angle and Velocity retain their previously approved labels.
+Control recordings are labelled Person Not Detected.
+Model performance will measure agreement with the inferred labeling method.
+It will not independently verify FIUS person-recognition performance.

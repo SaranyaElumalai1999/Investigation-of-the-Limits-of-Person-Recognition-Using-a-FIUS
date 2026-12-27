@@ -1,0 +1,72 @@
+FIUS FEATURE ANALYSIS EXECUTION LOG
+======================================================================
+
+[2026-12-21 21:28:43] Feature analysis started.
+[2026-12-21 21:28:43] Input dataset: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+[2026-12-21 21:28:43] Output directory: D:\Individual_Project\Feature_Analysis
+[2026-12-21 21:28:43] Loaded dataset with 16500 rows and 16 columns.
+[2026-12-21 21:28:43] Distance: 8 recordings, 4000 signals validated. Role: Main Experimental Parameter.
+[2026-12-21 21:28:43] Angle: 8 recordings, 4000 signals validated. Role: Main Experimental Parameter.
+[2026-12-21 21:28:43] Velocity: 5 recordings, 2500 signals validated. Role: Main Experimental Parameter.
+[2026-12-21 21:28:43] Objects: 8 recordings, 4000 signals validated. Role: Main Experimental Parameter.
+[2026-12-21 21:28:43] Empty_Space: 2 recordings, 1000 signals validated. Role: Supporting Control Dataset.
+[2026-12-21 21:28:43] Object_Only: 2 recordings, 1000 signals validated. Role: Supporting Control Dataset.
+[2026-12-21 21:28:43] Input validation completed successfully.
+[2026-12-21 21:28:43] Total recordings validated: 33
+[2026-12-21 21:28:43] Total feature rows validated: 16500
+[2026-12-21 21:28:43] Total features available: 12
+[2026-12-21 21:28:43] -----------------------------------------------------------------
+[2026-12-21 21:28:43] Starting analysis for Distance.
+[2026-12-21 21:28:43] Dataset role: Main Experimental Parameter
+[2026-12-21 21:28:43] Descriptive statistics saved for Distance.
+[2026-12-21 21:28:43] Outlier analysis saved for Distance.
+[2026-12-21 21:28:48] Generated 12 histograms for Distance.
+[2026-12-21 21:28:50] Generated correlation heatmap for Distance.
+[2026-12-21 21:28:50] -----------------------------------------------------------------
+[2026-12-21 21:28:50] Starting analysis for Angle.
+[2026-12-21 21:28:50] Dataset role: Main Experimental Parameter
+[2026-12-21 21:28:50] Descriptive statistics saved for Angle.
+[2026-12-21 21:28:50] Outlier analysis saved for Angle.
+[2026-12-21 21:28:54] Generated 12 histograms for Angle.
+[2026-12-21 21:28:55] Generated correlation heatmap for Angle.
+[2026-12-21 21:28:55] -----------------------------------------------------------------
+[2026-12-21 21:28:55] Starting analysis for Velocity.
+[2026-12-21 21:28:55] Dataset role: Main Experimental Parameter
+[2026-12-21 21:28:56] Descriptive statistics saved for Velocity.
+[2026-12-21 21:28:56] Outlier analysis saved for Velocity.
+[2026-12-21 21:29:00] Generated 12 histograms for Velocity.
+[2026-12-21 21:29:01] Generated correlation heatmap for Velocity.
+[2026-12-21 21:29:01] -----------------------------------------------------------------
+[2026-12-21 21:29:01] Starting analysis for Objects.
+[2026-12-21 21:29:01] Dataset role: Main Experimental Parameter
+[2026-12-21 21:29:02] Descriptive statistics saved for Objects.
+[2026-12-21 21:29:02] Outlier analysis saved for Objects.
+[2026-12-21 21:29:06] Generated 12 histograms for Objects.
+[2026-12-21 21:29:07] Generated correlation heatmap for Objects.
+[2026-12-21 21:29:07] -----------------------------------------------------------------
+[2026-12-21 21:29:07] Starting analysis for Empty_Space.
+[2026-12-21 21:29:07] Dataset role: Supporting Control Dataset
+[2026-12-21 21:29:07] Descriptive statistics saved for Empty_Space.
+[2026-12-21 21:29:07] Outlier analysis saved for Empty_Space.
+[2026-12-21 21:29:11] Generated 12 histograms for Empty_Space.
+[2026-12-21 21:29:13] Generated correlation heatmap for Empty_Space.
+[2026-12-21 21:29:13] -----------------------------------------------------------------
+[2026-12-21 21:29:13] Starting analysis for Object_Only.
+[2026-12-21 21:29:13] Dataset role: Supporting Control Dataset
+[2026-12-21 21:29:13] Descriptive statistics saved for Object_Only.
+[2026-12-21 21:29:13] Outlier analysis saved for Object_Only.
+[2026-12-21 21:29:17] Generated 12 histograms for Object_Only.
+[2026-12-21 21:29:19] Generated correlation heatmap for Object_Only.
+[2026-12-21 21:29:19] Combined descriptive statistics saved.
+[2026-12-21 21:29:19] Combined outlier analysis saved.
+[2026-12-21 21:29:19] =================================================================
+[2026-12-21 21:29:19] FEATURE ANALYSIS COMPLETED SUCCESSFULLY.
+[2026-12-21 21:29:19] Total datasets analysed: 6
+[2026-12-21 21:29:19] Total recordings analysed: 33
+[2026-12-21 21:29:19] Total signals analysed: 16500
+[2026-12-21 21:29:19] Total features analysed: 12
+[2026-12-21 21:29:19] Total histograms: 72
+[2026-12-21 21:29:19] Total correlation heatmaps: 6
+[2026-12-21 21:29:19] Execution time: 35.62 seconds
+[2026-12-21 21:29:19] Report saved: D:\Individual_Project\Feature_Analysis\Feature_Analysis_Report.txt
+[2026-12-21 21:29:19] =================================================================

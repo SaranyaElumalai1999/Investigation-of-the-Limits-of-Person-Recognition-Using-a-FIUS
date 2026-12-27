@@ -1,0 +1,24 @@
+FIUS DETECTION THRESHOLD ANALYSIS LOG
+======================================================================
+
+[2026-12-21 21:45:12] Loading feature dataset: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+[2026-12-21 21:45:12] Distance: 8 recordings, 4000 signals validated.
+[2026-12-21 21:45:12] Angle: 8 recordings, 4000 signals validated.
+[2026-12-21 21:45:12] Velocity: 5 recordings, 2500 signals validated.
+[2026-12-21 21:45:12] Objects: 8 recordings, 4000 signals validated.
+[2026-12-21 21:45:12] Empty_Space: 2 recordings, 1000 signals validated.
+[2026-12-21 21:45:12] Object_Only: 2 recordings, 1000 signals validated.
+[2026-12-21 21:45:12] Person-present signals: 14500
+[2026-12-21 21:45:12] Control signals: 2000
+[2026-12-21 21:45:12] Candidate thresholds calculated from control datasets.
+[2026-12-21 21:45:20] ======================================================================
+[2026-12-21 21:45:20] DETECTION THRESHOLD ANALYSIS COMPLETED SUCCESSFULLY.
+[2026-12-21 21:45:20] Total recordings analysed: 33
+[2026-12-21 21:45:20] Total signals analysed: 16500
+[2026-12-21 21:45:20] Signal-strength features analysed: 5
+[2026-12-21 21:45:20] Candidate thresholds calculated: 5
+[2026-12-21 21:45:20] Control comparison histograms: 5
+[2026-12-21 21:45:20] Six-dataset comparison histograms: 5
+[2026-12-21 21:45:20] Execution time: 7.67 seconds
+[2026-12-21 21:45:20] Report saved: D:\Individual_Project\Detection_Threshold_Analysis\Detection_Threshold_Analysis_Report.txt
+[2026-12-21 21:45:20] ======================================================================

@@ -1,0 +1,76 @@
+FIUS PROJECT - ML DATASET PREPARATION REPORT
+===========================================================================
+Execution Date: 2026-12-21 22:28:55
+Original Feature File: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+Signal Label File: D:\Individual_Project\Detection_Labeling\Signal_Level_Provisional_Labels.csv
+Recording Label File: D:\Individual_Project\Detection_Labeling\Recording_Level_Provisional_Labels.csv
+
+DATASET VALIDATION
+-------------------------------------------------------
+Total datasets: 6
+Total recordings: 33
+Total signals: 16500
+Original features: 12
+Signals per recording: 500
+Signal and recording labels: Consistent
+Updated Stage 5C labeling rules: Validated
+
+RECORDING-LEVEL LABEL DISTRIBUTION
+-------------------------------------------------------
+Angle: 8 detected, 0 not detected
+Distance: 8 detected, 0 not detected
+Empty_Space: 0 detected, 2 not detected
+Object_Only: 0 detected, 2 not detected
+Objects: 7 detected, 1 not detected
+Velocity: 4 detected, 1 not detected
+
+FINAL PROVISIONAL SIGNAL LABEL DISTRIBUTION
+-------------------------------------------------------
+Person Detected signals: 13500
+Person Not Detected signals: 3000
+Total labelled signals: 16500
+
+DATASET-WISE SIGNAL LABEL DISTRIBUTION
+-------------------------------------------------------
+Angle: 4000 detected signals, 0 not-detected signals
+Distance: 4000 detected signals, 0 not-detected signals
+Empty_Space: 0 detected signals, 1000 not-detected signals
+Object_Only: 0 detected signals, 1000 not-detected signals
+Objects: 3500 detected signals, 500 not-detected signals
+Velocity: 2000 detected signals, 500 not-detected signals
+
+MODEL DATASET PREPARATION
+-------------------------------------------------------
+Model input features: 12
+Target label: Target_Label
+Person Detected = 1
+Person Not Detected = 0
+Recording group identifier: Recording_Group_ID
+Derived multi-feature score excluded from model inputs.
+Robust Z-score features excluded from model inputs.
+No threshold sensitivity analysis performed.
+No model training performed.
+No train/test split performed.
+
+IMPORTANT METHODOLOGICAL LIMITATIONS
+-------------------------------------------------------
+Target labels are inferred from sensor feature evidence and known control conditions.
+Target labels are not independently verified FIUS detection outcomes.
+Distance and Objects use at least one strong-evidence signal as the recording-level rule.
+Angle and Velocity retain their previously approved recording-level labels.
+Control recordings are labelled Person Not Detected.
+A single strong-evidence signal may be affected by noise or an unusual measurement.
+The labels were derived using sensor features that are also included in the model dataset.
+A model trained on these labels will learn agreement with the inferred rule.
+It cannot independently establish actual FIUS recognition performance.
+Signals from the same recording must remain in the same data partition.
+Random signal-level train/test splitting must not be used.
+Only 33 recordings are available for group-level evaluation.
+
+OUTPUT DIRECTORY
+D:\Individual_Project\ML_Dataset_Preparation
+
+EXECUTION LOG
+D:\Individual_Project\Logs\ML_Dataset_Preparation_Log.txt
+
+Execution Time: 0.79 seconds

@@ -1,0 +1,35 @@
+FIUS ML DATASET PREPARATION EXECUTION LOG
+===========================================================================
+
+[2026-12-21 22:28:54] All required input files are available.
+[2026-12-21 22:28:54] Original feature rows loaded: 16500
+[2026-12-21 22:28:54] Signal-level label rows loaded: 16500
+[2026-12-21 22:28:54] Recording-level label rows loaded: 33
+[2026-12-21 22:28:54] Distance: 8 recordings, 4000 signals validated.
+[2026-12-21 22:28:54] Angle: 8 recordings, 4000 signals validated.
+[2026-12-21 22:28:54] Velocity: 5 recordings, 2500 signals validated.
+[2026-12-21 22:28:54] Objects: 8 recordings, 4000 signals validated.
+[2026-12-21 22:28:54] Empty_Space: 2 recordings, 1000 signals validated.
+[2026-12-21 22:28:54] Object_Only: 2 recordings, 1000 signals validated.
+[2026-12-21 22:28:54] Signal-level and recording-level label consistency validated.
+[2026-12-21 22:28:54] Updated Stage 5C labeling rules and recording distribution validated.
+[2026-12-21 22:28:54] All 12 original features validated.
+[2026-12-21 22:28:54] Original features successfully merged with provisional labels.
+[2026-12-21 22:28:54] Final signal-level and recording-level label distributions generated.
+[2026-12-21 22:28:55] Complete labelled ML dataset saved.
+[2026-12-21 22:28:55] Feature matrix saved with 12 features.
+[2026-12-21 22:28:55] Target labels and recording group identifiers saved.
+[2026-12-21 22:28:55] All final execution validation checks passed.
+[2026-12-21 22:28:55] ===========================================================================
+[2026-12-21 22:28:55] ML DATASET PREPARATION COMPLETED SUCCESSFULLY.
+[2026-12-21 22:28:55] Total recordings: 33
+[2026-12-21 22:28:55] Total signals: 16500
+[2026-12-21 22:28:55] Original features retained: 12
+[2026-12-21 22:28:55] Person Detected signals: 13500
+[2026-12-21 22:28:55] Person Not Detected signals: 3000
+[2026-12-21 22:28:55] Model feature matrix and target labels saved separately.
+[2026-12-21 22:28:55] No threshold sensitivity analysis performed.
+[2026-12-21 22:28:55] No model training or data splitting performed.
+[2026-12-21 22:28:55] Execution time: 0.79 seconds
+[2026-12-21 22:28:55] Report saved: D:\Individual_Project\ML_Dataset_Preparation\ML_Dataset_Preparation_Report.txt
+[2026-12-21 22:28:55] ===========================================================================
