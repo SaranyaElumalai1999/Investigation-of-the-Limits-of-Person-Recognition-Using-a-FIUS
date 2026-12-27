@@ -1,0 +1,92 @@
+FIUS PROJECT - CORRECTED FFT TRANSFORMATION REPORT
+======================================================================
+Execution date: 2026-12-21 21:13:21.910193
+
+DATASET RECORDING COUNTS
+----------------------------------------------------------------------
+Distance: Expected 8
+Angle: Expected 8
+Velocity: Expected 5
+Objects: Expected 8
+Empty_Space: Expected 2
+Object_Only: Expected 2
+Expected total recordings: 33
+
+PROCESSING SUMMARY
+----------------------------------------------------------------------
+Total recordings processed: 33
+Total valid signals: 16500
+Total invalid rows: 0
+NPZ files generated: 33
+CSV files generated: 33
+Frequency graphs generated: 33
+
+VERIFIED FIUS SAMPLING INFORMATION
+----------------------------------------------------------------------
+Sampling frequency: 1953125.0 Hz
+Sampling interval: 5.12e-07 seconds
+Nyquist frequency: 976562.5 Hz
+FFT frequency resolution: 39.0625 Hz
+
+FFT CONFIGURATION
+----------------------------------------------------------------------
+Samples per signal: 50000
+Transformation: Real Fast Fourier Transform (rFFT)
+Spectrum: One-sided amplitude spectrum
+FFT bins per signal: 25001
+Frequency axis: Actual frequency in Hz
+
+CSV STRUCTURE
+----------------------------------------------------------------------
+One Frequency_Hz column and one column per valid signal.
+Each recording has a separate CSV file.
+CSV files can be inspected using Microsoft Excel.
+
+RECORDING DETAILS
+----------------------------------------------------------------------
+Distance | signal_d110.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d140.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d180.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d200.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d225.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d40.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d60.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Distance | signal_d80.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_20degree_left.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_20degree_right.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_40degree_left.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_40degree_right.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_60degree_left.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_60degree_right.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_90degree_right.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Angle | signal_d100_0degree.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Velocity | signal_fastwalk.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Velocity | signal_jogging.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Velocity | signal_Mediumwalk.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Velocity | signal_normalwalk.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Velocity | signal_stationary.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_bag_od120_pd160.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_bag_od180_pd200.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_bag_od30_pd80.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_bag_od60_pd100.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_chair_od100_pd180.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_chair_od140_pd225.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_chair_od50_pd100.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Objects | signal_chair_od80_pd140.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Empty_Space | signal_1.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Empty_Space | signal_2.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Object_Only | signal_d100_bag.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+Object_Only | signal_d100_chair.csv | Total rows: 500 | Valid: 500 | Invalid: 0
+
+OUTPUT LOCATIONS
+----------------------------------------------------------------------
+Numerical FFT data: D:\Individual_Project\FFT_Data
+Frequency graphs: D:\Individual_Project\FFT_Domain_Visualization
+Analysis report: D:\Individual_Project\FFT_Domain_Visualization\FFT_Visualization_Report.txt
+Execution log: D:\Individual_Project\Logs\FFT_Transformation_Log.txt
+
+All valid signals were included in FFT transformation.
+Four representative spectra were plotted per recording.
+Original raw CSV recordings were not modified.
+
+CORRECTED FFT TRANSFORMATION COMPLETED
