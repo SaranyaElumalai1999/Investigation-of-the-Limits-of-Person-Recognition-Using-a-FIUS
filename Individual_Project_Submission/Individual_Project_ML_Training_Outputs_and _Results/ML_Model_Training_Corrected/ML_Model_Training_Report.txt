@@ -1,0 +1,170 @@
+FIUS PROJECT - STAGE 6B
+CORRECTED MACHINE LEARNING MODEL TRAINING AND COMPARISON
+===========================================================================
+Execution date: 2026-12-21 22:38:24.614628
+
+DATASET SUMMARY
+Training: 11500 signals, 23 recordings
+Validation: 2500 signals, 5 recordings
+Testing: 2500 signals, 5 recordings
+
+REFERENCE CLASS DISTRIBUTION
+Training: Person Detected=19, Person Not Detected=4
+Validation: Person Detected=4, Person Not Detected=1
+Testing: Person Detected=4, Person Not Detected=1
+
+FEATURES
+Time_Mean
+Time_Standard_Deviation
+Time_RMS
+Time_Minimum
+Time_Maximum
+Time_Peak_to_Peak
+Time_Absolute_Peak
+Dominant_Frequency_Hz
+Spectral_Energy
+Mean_Spectral_Magnitude
+Spectral_Centroid_Hz
+Peak_Spectral_Magnitude
+
+CROSS-VALIDATION RESULTS
+               Model  CV_Folds  Accuracy  Precision   Recall  F1_Score  Specificity  Balanced_Accuracy  ROC_AUC  CV_Training_Time_Seconds
+ Logistic Regression         4  0.610767   0.831712 0.669200  0.731234       0.3045           0.486850 0.472159                  0.261965
+                 KNN         4  0.781800   0.823258 0.936550  0.875919       0.0525           0.494525 0.484728                  0.085737
+                 SVM         4  0.651833   0.806542 0.752975  0.774094       0.1700           0.461487 0.447338                 40.316344
+       Decision Tree         4  0.757217   0.827183 0.891075  0.857853       0.1245           0.507788 0.507788                  0.374307
+       Random Forest         4  0.770083   0.823258 0.917250  0.867426       0.0750           0.496125 0.507663                  3.075490
+         Extra Trees         4  0.811133   0.827315 0.974800  0.894831       0.0405           0.507650 0.503725                  2.073194
+Gaussian Naive Bayes         4  0.730450   0.858162 0.812500  0.832430       0.3195           0.566000 0.543476                  0.034142
+                 MLP         4  0.774350   0.817710 0.933925  0.871793       0.0205           0.477212 0.397712                 65.690569
+   Gradient Boosting         4  0.814483   0.828461 0.978325  0.896841       0.0445           0.511413 0.550443                  9.626798
+             XGBoost         4  0.812700   0.828343 0.975600  0.895696       0.0465           0.511050 0.539249                  1.858248
+
+VALIDATION MODEL COMPARISON
+ Accuracy  Precision  Recall  F1_Score  Specificity  Balanced_Accuracy  ROC_AUC   TP  FP  TN  FN                Model  Validation_Signals  Validation_Recordings
+   0.8860   0.995378  0.8615  0.923613        0.984            0.92275 0.942463 1723   8 492 277  Logistic Regression                2500                      5
+   0.7940   0.798793  0.9925  0.885173        0.000            0.49625 0.057612 1985 500   0  15    Gradient Boosting                2500                      5
+   0.7992   0.825652  0.9495  0.883256        0.198            0.57375 0.921500 1899 401  99 101 Gaussian Naive Bayes                2500                      5
+   0.7908   0.798143  0.9885  0.883181        0.000            0.49425 0.012902 1977 500   0  23              XGBoost                2500                      5
+   0.7904   0.798061  0.9880  0.882931        0.000            0.49400 0.014584 1976 500   0  24          Extra Trees                2500                      5
+   0.7816   0.796977  0.9755  0.877248        0.006            0.49075 0.097378 1951 497   3  49                  MLP                2500                      5
+   0.7728   0.794408  0.9660  0.871841        0.000            0.48300 0.306250 1932 500   0  68                  KNN                2500                      5
+   0.7696   0.793729  0.9620  0.869801        0.000            0.48100 0.012624 1924 500   0  76        Random Forest                2500                      5
+   0.7400   0.787234  0.9250  0.850575        0.000            0.46250 0.462500 1850 500   0 150        Decision Tree                2500                      5
+   0.6808   0.772934  0.8510  0.810090        0.000            0.42550 0.270516 1702 500   0 298                  SVM                2500                      5
+
+SELECTED MODEL
+Logistic Regression
+
+INDEPENDENT TESTING RESULTS
+ Accuracy  Precision  Recall  F1_Score  Specificity  Balanced_Accuracy  ROC_AUC  TP  FP  TN   FN      Selected_Model  Testing_Signals  Testing_Recordings
+   0.4696   0.760031  0.4925  0.597694        0.378            0.43525 0.396396 985 311 189 1015 Logistic Regression             2500                   5
+
+TEST CONFUSION MATRIX
+ True_Negative  False_Positive  False_Negative  True_Positive
+           189             311            1015            985
+
+TEST RECORDING-WISE RESULTS
+Parameter               Recording               Recording_Group_ID  Reference_Label    Reference_Status  Total_Signals  Actual_Detected  Actual_Not_Detected  Predicted_Detected  Predicted_Not_Detected  Correctly_Detected  Missed_Detections  Correctly_Not_Detected  False_Detections  Correctly_Classified  Incorrectly_Classified  Correct_Percentage Detection_Interpretation
+    Angle   signal_90degree_right     Angle__signal_90degree_right                1     Person Detected            500              500                    0                 459                      41                 459                 41                       0                 0                   459                      41                91.8          Person Detected
+ Distance             signal_d110            Distance__signal_d110                1     Person Detected            500              500                    0                 374                     126                 374                126                       0                 0                   374                     126                74.8          Person Detected
+  Objects  signal_bag_od180_pd200  Objects__signal_bag_od180_pd200                1     Person Detected            500              500                    0                  10                     490                  10                490                       0                 0                    10                     490                 2.0       Partially Detected
+  Objects signal_chair_od80_pd140 Objects__signal_chair_od80_pd140                1     Person Detected            500              500                    0                 142                     358                 142                358                       0                 0                   142                     358                28.4          Person Detected
+ Velocity         signal_fastwalk        Velocity__signal_fastwalk                0 Person Not Detected            500                0                  500                 311                     189                   0                  0                     189               311                   189                     311                37.8      Person Not Detected
+
+TESTING DETECTION INTERPRETATION SUMMARY
+Detection_Interpretation  Number_of_Recordings  Percentage_of_Recordings
+         Person Detected                     3                      60.0
+      Partially Detected                     1                      20.0
+     Person Not Detected                     1                      20.0
+
+BEST MODEL PER PARAMETER
+Parameter               Model  Average_Recording_Correct_Percentage
+    Angle   Gradient Boosting                                  98.9
+ Distance   Gradient Boosting                                  99.2
+  Objects Logistic Regression                                  98.4
+ Velocity   Gradient Boosting                                 100.0
+
+BEST MODEL PER RECORDING
+              Model Parameter                Recording                Recording_Group_ID  Total_Signals  Actual_Detected  Actual_Not_Detected  Predicted_Detected  Predicted_Not_Detected  Correctly_Detected  Missed_Detections  Correctly_Not_Detected  False_Detections  Correctly_Classified  Incorrectly_Classified  Correct_Percentage
+        Extra Trees     Angle    signal_40degree_right      Angle__signal_40degree_right            500              500                    0                 497                       3                 497                  3                       0                 0                   497                       3                99.4
+  Gradient Boosting     Angle    signal_60degree_right      Angle__signal_60degree_right            500              500                    0                 492                       8                 492                  8                       0                 0                   492                       8                98.4
+  Gradient Boosting  Distance               signal_d40              Distance__signal_d40            500              500                    0                 496                       4                 496                  4                       0                 0                   496                       4                99.2
+Logistic Regression   Objects signal_chair_od140_pd225 Objects__signal_chair_od140_pd225            500                0                  500                   8                     492                   0                  0                     492                 8                   492                       8                98.4
+  Gradient Boosting  Velocity        signal_normalwalk       Velocity__signal_normalwalk            500              500                    0                 500                       0                 500                  0                       0                 0                   500                       0               100.0
+
+FINAL VALIDATION
+                                                     Check Status                                                                                           Details
+                                   Training dataset loaded   PASS                                                                                     11500 signals
+                                 Validation dataset loaded   PASS                                                                                      2500 signals
+                                    Testing dataset loaded   PASS                                                                                      2500 signals
+                                 12 original features used   PASS                                                                                       12 features
+                                         10 models trained   PASS                                                                                         10 models
+                            Four-fold grouped CV completed   PASS                                                                             40 model-fold results
+                                       No CV group overlap   PASS                                                                            Zero recording overlap
+                      Training OOF prediction file created   PASS D:\Individual_Project\ML_Model_Training_Corrected\Training_Out_of_Fold_Predictions_All_Models.csv
+              Training OOF predictions cover all 10 models   PASS                                                                                         10 models
+             Training OOF predictions contain 115,000 rows   PASS                                                                                       115000 rows
+                     Each model has 11,500 OOF predictions   PASS                                                                  11,500 OOF predictions per model
+Training OOF predictions cover all 23 recordings per model   PASS                                                                     23 recording groups per model
+              No duplicate training OOF signal predictions   PASS                                                                                  0 duplicate rows
+        Training OOF signal numbers remain within 1 to 500   PASS                                                               Original signal numbering preserved
+          Training OOF recording summary contains 230 rows   PASS                                                                          230 recording/model rows
+                        All models evaluated on validation   PASS                                                                                         10 models
+                      Best model selected using validation   PASS                                                                               Logistic Regression
+                             Independent testing completed   PASS                                                       Selected model evaluated on testing dataset
+                         Both reference classes in testing   PASS                                                      Both Person Detected and Person Not Detected
+                             Testing predictions generated   PASS                                                                                  2500 predictions
+                       Testing recording results generated   PASS                                                                                      5 recordings
+                          Testing interpretation generated   PASS                                                            Detection interpretation column exists
+                  Testing interpretation summary generated   PASS                                                     Three interpretation categories accounted for
+                Zero and missing percentage interpretation   PASS                                              Zero and missing percentages are Person Not Detected
+                           Below 15 percent interpretation   PASS                                                       Positive reference with percentage below 15
+                                 15 percent interpretation   PASS                                                                     15 percent is Person Detected
+                         Negative reference interpretation   PASS                                                    Negative reference remains Person Not Detected
+                                   10 trained models saved   PASS                                                                                          10 files
+                                    Excel workbook created   PASS           D:\Individual_Project\ML_Model_Training_Corrected\Stage_6B_Complete_Results_Tables.xlsx
+                          Overall comparison graph created   PASS                                                                               Overall model graph
+                            Cross-validation graph created   PASS                                                                            Cross-validation graph
+                             Four parameter graphs created   PASS                                                             Distance, Angle, Velocity and Objects
+                           Four parameter heatmaps created   PASS                                                                                     Four heatmaps
+                             Four recording graphs created   PASS                                                                             Four recording graphs
+                  10 validation confusion matrices created   PASS                                                                             10 confusion matrices
+                          Testing confusion matrix created   PASS                                                                     Selected model testing matrix
+                      Testing interpretation graph created   PASS                                                                      Testing interpretation graph
+                            15 report-ready tables created   PASS                                                                                   19 table images
+                             Report-ready graphs generated   PASS                                                                                   31 graph images
+
+METHODOLOGICAL NOTES
+1. All 12 original extracted features were used.
+2. Ten machine-learning models were compared.
+3. Four-fold Stratified Group Cross-Validation was used.
+4. Recording groups were kept separate across CV folds.
+4A. Signal-level out-of-fold predictions were saved for all 11,500 training signals for each of the 10 models.
+4B. Each training signal received exactly one out-of-fold prediction per model, generated by a fold model that did not train on that signal's recording group.
+4C. Training OOF predictions are saved in Training_Out_of_Fold_Predictions_All_Models.csv and are used for training recording-wise evaluation.
+5. Validation data was used for model comparison and selection.
+6. Testing data was used only for independent final evaluation.
+7. Both Person Detected and Person Not Detected classes were retained.
+8. Reference labels are provisional feature-derived labels.
+9. Results measure agreement with the reference labels.
+10. Validation and testing each contain one negative recording.
+11. Negative-class estimates therefore have limited independent recording support.
+12. Signals from the same recording are correlated.
+13. Parameter-wise comparisons with only one reference class cannot establish performance for both classes.
+14. Best model per parameter is based on average recording-wise correct percentage.
+15. Testing interpretation is a separate reporting category based on the provisional reference label and model agreement.
+16. If the reference label is Person Not Detected, the interpretation is Person Not Detected.
+17. If the correct percentage is zero or missing, the interpretation is Person Not Detected.
+18. If the reference label is Person Detected and the correct percentage is above zero but below 15 percent, the interpretation is Partially Detected.
+19. If the reference label is Person Detected and the correct percentage is 15 percent or higher, the interpretation is Person Detected.
+20. These reporting categories do not modify model predictions, reference labels or measured performance.
+21. These categories do not independently verify actual FIUS person detection.
+22. MLP internal random early stopping was disabled to avoid random signal-level internal validation splitting.
+
+OUTPUT LOCATIONS
+Main output: D:\Individual_Project\ML_Model_Training_Corrected
+Graphs: D:\Individual_Project\ML_Model_Training_Corrected\Final_Results_Graphs
+Report-ready tables: D:\Individual_Project\ML_Model_Training_Corrected\Final_Results_Graphs\Report_Ready_Tables
+Trained models: D:\Individual_Project\ML_Model_Training_Corrected\Trained_Models
+Excel workbook: D:\Individual_Project\ML_Model_Training_Corrected\Stage_6B_Complete_Results_Tables.xlsx
