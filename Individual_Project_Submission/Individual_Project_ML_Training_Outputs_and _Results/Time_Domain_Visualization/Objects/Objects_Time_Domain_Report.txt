@@ -1,0 +1,33 @@
+FIUS PROJECT - OBJECTS TIME-DOMAIN REPORT
+===========================================================================
+Execution Date: 2026-12-21 20:50:09.915126
+Input Directory: D:\Individual_Project\Time_Domain_Raw_Data\Object_between_beam_and_person_Dataset
+Output Directory: D:\Individual_Project\Time_Domain_Visualization\Objects
+===========================================================================
+Expected CSV Recordings: 8
+Actual CSV Recordings: 8
+---------------------------------------------------------------------------
+SUCCESS: signal_bag_od120_pd160.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_bag_od120_pd160_Waveform_Visualization.png
+SUCCESS: signal_bag_od180_pd200.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_bag_od180_pd200_Waveform_Visualization.png
+SUCCESS: signal_bag_od30_pd80.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_bag_od30_pd80_Waveform_Visualization.png
+SUCCESS: signal_bag_od60_pd100.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_bag_od60_pd100_Waveform_Visualization.png
+SUCCESS: signal_chair_od100_pd180.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_chair_od100_pd180_Waveform_Visualization.png
+SUCCESS: signal_chair_od140_pd225.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_chair_od140_pd225_Waveform_Visualization.png
+SUCCESS: signal_chair_od50_pd100.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_chair_od50_pd100_Waveform_Visualization.png
+SUCCESS: signal_chair_od80_pd140.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Objects\Individual_Waveforms\signal_chair_od80_pd140_Waveform_Visualization.png
+---------------------------------------------------------------------------
+Total CSV Recordings: 8
+Successful Recordings: 8
+Failed Recordings: 0
+Total Signals Processed: 4000
+Statistics File: D:\Individual_Project\Time_Domain_Visualization\Objects\Objects_Time_Domain_Statistics.csv
+Execution Duration: 0:01:54.699611
+Dataset Status: COMPLETED SUCCESSFULLY

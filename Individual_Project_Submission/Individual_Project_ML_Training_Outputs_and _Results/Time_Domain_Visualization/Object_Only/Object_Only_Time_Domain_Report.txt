@@ -1,0 +1,21 @@
+FIUS PROJECT - OBJECT_ONLY TIME-DOMAIN REPORT
+===========================================================================
+Execution Date: 2026-12-21 20:52:32.950405
+Input Directory: D:\Individual_Project\Time_Domain_Raw_Data\Object_Dataset
+Output Directory: D:\Individual_Project\Time_Domain_Visualization\Object_Only
+===========================================================================
+Expected CSV Recordings: 2
+Actual CSV Recordings: 2
+---------------------------------------------------------------------------
+SUCCESS: signal_d100_bag.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Object_Only\Individual_Waveforms\signal_d100_bag_Waveform_Visualization.png
+SUCCESS: signal_d100_chair.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Object_Only\Individual_Waveforms\signal_d100_chair_Waveform_Visualization.png
+---------------------------------------------------------------------------
+Total CSV Recordings: 2
+Successful Recordings: 2
+Failed Recordings: 0
+Total Signals Processed: 1000
+Statistics File: D:\Individual_Project\Time_Domain_Visualization\Object_Only\Object_Only_Time_Domain_Statistics.csv
+Execution Duration: 0:00:29.130908
+Dataset Status: COMPLETED SUCCESSFULLY

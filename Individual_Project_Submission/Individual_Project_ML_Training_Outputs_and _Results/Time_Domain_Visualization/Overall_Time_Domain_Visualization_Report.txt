@@ -1,0 +1,50 @@
+FIUS PROJECT - TIME-DOMAIN WAVEFORM VISUALIZATION
+===========================================================================
+Execution Date: 2026-12-21 20:45:09.898894
+Raw Data Directory: D:\Individual_Project\Time_Domain_Raw_Data
+Output Directory: D:\Individual_Project\Time_Domain_Visualization
+Expected Total Recordings: 33
+===========================================================================
+
+Distance: COMPLETED SUCCESSFULLY
+Recordings: 8
+Successful: 8
+Failed: 0
+
+Angle: COMPLETED SUCCESSFULLY
+Recordings: 8
+Successful: 8
+Failed: 0
+
+Velocity: COMPLETED SUCCESSFULLY
+Recordings: 5
+Successful: 5
+Failed: 0
+
+Objects: COMPLETED SUCCESSFULLY
+Recordings: 8
+Successful: 8
+Failed: 0
+
+Empty_Space: COMPLETED SUCCESSFULLY
+Recordings: 2
+Successful: 2
+Failed: 0
+
+Object_Only: COMPLETED SUCCESSFULLY
+Recordings: 2
+Successful: 2
+Failed: 0
+
+===========================================================================
+OVERALL TIME-DOMAIN VISUALIZATION SUMMARY
+===========================================================================
+Expected Total Recordings: 33
+Actual Total Recordings: 33
+Successful Recordings: 33
+Failed Recordings: 0
+Total Signals Processed: 16500
+Execution Start: 2026-12-21 20:45:09.898894
+Execution End: 2026-12-21 20:53:02.081313
+Total Execution Duration: 0:07:52.182419
+OVERALL STATUS: COMPLETED SUCCESSFULLY

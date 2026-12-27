@@ -1,0 +1,70 @@
+FIUS PROJECT - TIME-DOMAIN DATASET VERIFICATION
+===========================================================================
+Verification Date: 2026-12-21 20:44:22.630007
+Raw Data Location: D:\Individual_Project\Time_Domain_Raw_Data
+Output Location: D:\Individual_Project\Time_Domain_Visualization
+---------------------------------------------------------------------------
+Distance: 8 CSV files | VERIFIED
+Angle: 8 CSV files | VERIFIED
+Velocity: 5 CSV files | VERIFIED
+Objects: 8 CSV files | VERIFIED
+Empty_Space: 2 CSV files | VERIFIED
+Object_Only: 2 CSV files | VERIFIED
+---------------------------------------------------------------------------
+EXPECTED TOTAL CSV FILES: 33
+ACTUAL TOTAL CSV FILES: 33
+OVERALL DATASET COUNT: VERIFIED
+
+RECORDING FILE DETAILS
+===========================================================================
+
+Distance DATASET
+---------------------------------------------------------------------------
+1. signal_d110.csv
+2. signal_d140.csv
+3. signal_d180.csv
+4. signal_d200.csv
+5. signal_d225.csv
+6. signal_d40.csv
+7. signal_d60.csv
+8. signal_d80.csv
+
+Angle DATASET
+---------------------------------------------------------------------------
+1. signal_20degree_left.csv
+2. signal_20degree_right.csv
+3. signal_40degree_left.csv
+4. signal_40degree_right.csv
+5. signal_60degree_left.csv
+6. signal_60degree_right.csv
+7. signal_90degree_right.csv
+8. signal_d100_0degree.csv
+
+Velocity DATASET
+---------------------------------------------------------------------------
+1. signal_fastwalk.csv
+2. signal_jogging.csv
+3. signal_Mediumwalk.csv
+4. signal_normalwalk.csv
+5. signal_stationary.csv
+
+Objects DATASET
+---------------------------------------------------------------------------
+1. signal_bag_od120_pd160.csv
+2. signal_bag_od180_pd200.csv
+3. signal_bag_od30_pd80.csv
+4. signal_bag_od60_pd100.csv
+5. signal_chair_od100_pd180.csv
+6. signal_chair_od140_pd225.csv
+7. signal_chair_od50_pd100.csv
+8. signal_chair_od80_pd140.csv
+
+Empty_Space DATASET
+---------------------------------------------------------------------------
+1. signal_1.csv
+2. signal_2.csv
+
+Object_Only DATASET
+---------------------------------------------------------------------------
+1. signal_d100_bag.csv
+2. signal_d100_chair.csv

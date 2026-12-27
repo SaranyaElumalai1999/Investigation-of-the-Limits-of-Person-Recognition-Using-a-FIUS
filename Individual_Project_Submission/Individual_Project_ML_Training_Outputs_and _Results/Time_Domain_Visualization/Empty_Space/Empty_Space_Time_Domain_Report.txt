@@ -1,0 +1,21 @@
+FIUS PROJECT - EMPTY_SPACE TIME-DOMAIN REPORT
+===========================================================================
+Execution Date: 2026-12-21 20:52:04.614737
+Input Directory: D:\Individual_Project\Time_Domain_Raw_Data\Empty Space_Dataset
+Output Directory: D:\Individual_Project\Time_Domain_Visualization\Empty_Space
+===========================================================================
+Expected CSV Recordings: 2
+Actual CSV Recordings: 2
+---------------------------------------------------------------------------
+SUCCESS: signal_1.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Empty_Space\Individual_Waveforms\signal_1_Waveform_Visualization.png
+SUCCESS: signal_2.csv
+Waveform Output: D:\Individual_Project\Time_Domain_Visualization\Empty_Space\Individual_Waveforms\signal_2_Waveform_Visualization.png
+---------------------------------------------------------------------------
+Total CSV Recordings: 2
+Successful Recordings: 2
+Failed Recordings: 0
+Total Signals Processed: 1000
+Statistics File: D:\Individual_Project\Time_Domain_Visualization\Empty_Space\Empty_Space_Time_Domain_Statistics.csv
+Execution Duration: 0:00:28.335668
+Dataset Status: COMPLETED SUCCESSFULLY
