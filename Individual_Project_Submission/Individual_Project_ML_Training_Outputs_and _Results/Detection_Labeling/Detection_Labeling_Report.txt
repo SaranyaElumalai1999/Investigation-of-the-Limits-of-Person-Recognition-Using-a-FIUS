@@ -1,0 +1,140 @@
+FIUS PROJECT - PROVISIONAL DETECTION LABELING REPORT
+===========================================================================
+Execution Date: 2026-12-21 22:28:24
+Input File: D:\Individual_Project\Multi_Feature_Detection_Analysis\Signal_Wise_Multi_Feature_Scores.csv
+Total Datasets: 6
+Total Recordings: 33
+Total Signals: 16500
+
+DATASET CLASSIFICATION
+-------------------------------------------------------
+Main Experimental Parameters: Distance, Angle, Velocity, Objects
+Supporting Control Datasets: Empty_Space, Object_Only
+
+UPDATED PROVISIONAL LABELING RULES
+-------------------------------------------------------
+Distance: At least one strong-evidence signal -> Person Detected.
+Distance: No strong-evidence signals -> Person Not Detected.
+Objects: At least one strong-evidence signal -> Person Detected.
+Objects: No strong-evidence signals -> Person Not Detected.
+Angle: Previously approved recording-level labels retained.
+Velocity: Previously approved recording-level labels retained.
+Empty_Space and Object_Only: Person Not Detected.
+
+CONTROL REFERENCE (DESCRIPTIVE ONLY)
+-------------------------------------------------------
+The maximum median score among four control recordings is retained
+for reporting and graphing only. It is not a classification threshold.
+Maximum control median: 0.27456105
+
+RECORDING-LEVEL RESULTS
+-------------------------------------------------------
+Distance | signal_d110 | Median Score: -0.028288 | Strong Evidence Signals: 19 | Label: Person Detected
+Distance | signal_d140 | Median Score: -0.092208 | Strong Evidence Signals: 20 | Label: Person Detected
+Distance | signal_d180 | Median Score: -0.087405 | Strong Evidence Signals: 1 | Label: Person Detected
+Distance | signal_d200 | Median Score: -0.169103 | Strong Evidence Signals: 4 | Label: Person Detected
+Distance | signal_d225 | Median Score: 0.023173 | Strong Evidence Signals: 7 | Label: Person Detected
+Distance | signal_d40 | Median Score: -0.097822 | Strong Evidence Signals: 1 | Label: Person Detected
+Distance | signal_d60 | Median Score: -0.097815 | Strong Evidence Signals: 4 | Label: Person Detected
+Distance | signal_d80 | Median Score: -0.058520 | Strong Evidence Signals: 1 | Label: Person Detected
+Angle | signal_20degree_left | Median Score: 0.530555 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_20degree_right | Median Score: 0.513906 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_40degree_left | Median Score: 0.633330 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_40degree_right | Median Score: 0.691774 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_60degree_left | Median Score: 0.403277 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_60degree_right | Median Score: 0.463830 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_90degree_right | Median Score: 0.636698 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Angle | signal_d100_0degree | Median Score: 0.418207 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Velocity | signal_fastwalk | Median Score: -0.098567 | Strong Evidence Signals: Not Applicable | Label: Person Not Detected
+Velocity | signal_jogging | Median Score: 0.633664 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Velocity | signal_Mediumwalk | Median Score: 0.430697 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Velocity | signal_normalwalk | Median Score: 0.625057 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Velocity | signal_stationary | Median Score: 0.541052 | Strong Evidence Signals: Not Applicable | Label: Person Detected
+Objects | signal_bag_od120_pd160 | Median Score: -0.033148 | Strong Evidence Signals: 1 | Label: Person Detected
+Objects | signal_bag_od180_pd200 | Median Score: -1.978242 | Strong Evidence Signals: 39 | Label: Person Detected
+Objects | signal_bag_od30_pd80 | Median Score: -0.514037 | Strong Evidence Signals: 77 | Label: Person Detected
+Objects | signal_bag_od60_pd100 | Median Score: 0.197179 | Strong Evidence Signals: 10 | Label: Person Detected
+Objects | signal_chair_od100_pd180 | Median Score: -0.977046 | Strong Evidence Signals: 15 | Label: Person Detected
+Objects | signal_chair_od140_pd225 | Median Score: -1.152139 | Strong Evidence Signals: 0 | Label: Person Not Detected
+Objects | signal_chair_od50_pd100 | Median Score: -0.619827 | Strong Evidence Signals: 44 | Label: Person Detected
+Objects | signal_chair_od80_pd140 | Median Score: -0.557073 | Strong Evidence Signals: 13 | Label: Person Detected
+Empty_Space | signal_1 | Median Score: 0.274561 | Strong Evidence Signals: Not Applicable | Label: Person Not Detected
+Empty_Space | signal_2 | Median Score: -0.196087 | Strong Evidence Signals: Not Applicable | Label: Person Not Detected
+Object_Only | signal_d100_bag | Median Score: 0.168322 | Strong Evidence Signals: Not Applicable | Label: Person Not Detected
+Object_Only | signal_d100_chair | Median Score: -1.497135 | Strong Evidence Signals: Not Applicable | Label: Person Not Detected
+
+DATASET-WISE LABEL SUMMARY
+-------------------------------------------------------
+
+Distance
+  Recordings: 8
+  Person Detected Recordings: 8
+  Person Not Detected Recordings: 0
+  Person Detected Signals: 4000
+  Person Not Detected Signals: 0
+
+Angle
+  Recordings: 8
+  Person Detected Recordings: 8
+  Person Not Detected Recordings: 0
+  Person Detected Signals: 4000
+  Person Not Detected Signals: 0
+
+Velocity
+  Recordings: 5
+  Person Detected Recordings: 4
+  Person Not Detected Recordings: 1
+  Person Detected Signals: 2000
+  Person Not Detected Signals: 500
+
+Objects
+  Recordings: 8
+  Person Detected Recordings: 7
+  Person Not Detected Recordings: 1
+  Person Detected Signals: 3500
+  Person Not Detected Signals: 500
+
+Empty_Space
+  Recordings: 2
+  Person Detected Recordings: 0
+  Person Not Detected Recordings: 2
+  Person Detected Signals: 0
+  Person Not Detected Signals: 1000
+
+Object_Only
+  Recordings: 2
+  Person Detected Recordings: 0
+  Person Not Detected Recordings: 2
+  Person Detected Signals: 0
+  Person Not Detected Signals: 1000
+
+OVERALL RESULTS
+-------------------------------------------------------
+Total Recordings: 33
+Person Detected Recordings: 27
+Person Not Detected Recordings: 6
+Total Signals: 16500
+Person Detected Signals: 13500
+Person Not Detected Signals: 3000
+
+IMPORTANT METHODOLOGICAL NOTES
+-------------------------------------------------------
+Labels are inferred from sensor-derived feature evidence and known controls.
+Labels are provisional and are not independently verified FIUS detection outcomes.
+Distance and Objects are labeled detected when at least one signal has strong evidence.
+Angle and Velocity retain their previously approved recording-level labels.
+The control reference is based on only four control recordings and is descriptive only.
+A single strong-evidence signal may be affected by noise or an unusual measurement.
+Recording-level labels are propagated to the 500 signals in each recording.
+Signals within one recording are not independent experimental repetitions.
+Machine-learning evaluation using these labels evaluates agreement with this provisional labeling method.
+It does not independently prove actual FIUS person recognition.
+No original feature values are modified or deleted.
+
+OUTPUT DIRECTORY
+D:\Individual_Project\Detection_Labeling
+
+EXECUTION LOG
+D:\Individual_Project\Logs\Detection_Labeling_Log.txt
+
+Execution Time: 2.03 seconds

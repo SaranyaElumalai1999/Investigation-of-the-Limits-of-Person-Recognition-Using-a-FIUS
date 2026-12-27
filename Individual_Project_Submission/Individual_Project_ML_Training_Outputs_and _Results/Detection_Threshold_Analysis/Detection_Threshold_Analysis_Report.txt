@@ -1,0 +1,88 @@
+FIUS PROJECT - DETECTION THRESHOLD ANALYSIS REPORT
+===========================================================================
+Execution Date: 2026-12-21 21:45:20
+Input Dataset: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+Total Recordings: 33
+Total Signals: 16500
+Total Analysed Features: 5
+
+DATASET GROUPS
+-------------------------------------------------------
+Person-Present Datasets: Distance, Angle, Velocity, Objects
+Control Datasets: Empty_Space, Object_Only
+
+THRESHOLD METHOD
+-------------------------------------------------------
+Control percentile: 99th percentile
+Control recordings are combined to calculate candidate thresholds.
+Thresholds are calculated separately for each selected feature.
+Signals above the candidate threshold have stronger feature values than the corresponding threshold.
+Signals at or below the threshold are flagged for further review.
+
+CANDIDATE THRESHOLDS
+-------------------------------------------------------
+Time_RMS: 154.07585
+Time_Absolute_Peak: 2332.11
+Spectral_Energy: 26632.663
+Mean_Spectral_Magnitude: 0.31647691
+Peak_Spectral_Magnitude: 40.089045
+
+PERSON-PRESENT DATASET COMPARISON
+-------------------------------------------------------
+
+Distance
+  Time_RMS: 0.30% above threshold, 99.70% at or below threshold.
+  Time_Absolute_Peak: 1.57% above threshold, 98.42% at or below threshold.
+  Spectral_Energy: 0.30% above threshold, 99.70% at or below threshold.
+  Mean_Spectral_Magnitude: 0.40% above threshold, 99.60% at or below threshold.
+  Peak_Spectral_Magnitude: 0.03% above threshold, 99.98% at or below threshold.
+
+Angle
+  Time_RMS: 0.55% above threshold, 99.45% at or below threshold.
+  Time_Absolute_Peak: 0.88% above threshold, 99.12% at or below threshold.
+  Spectral_Energy: 0.55% above threshold, 99.45% at or below threshold.
+  Mean_Spectral_Magnitude: 1.18% above threshold, 98.83% at or below threshold.
+  Peak_Spectral_Magnitude: 0.30% above threshold, 99.70% at or below threshold.
+
+Velocity
+  Time_RMS: 0.52% above threshold, 99.48% at or below threshold.
+  Time_Absolute_Peak: 0.60% above threshold, 99.40% at or below threshold.
+  Spectral_Energy: 0.52% above threshold, 99.48% at or below threshold.
+  Mean_Spectral_Magnitude: 1.28% above threshold, 98.72% at or below threshold.
+  Peak_Spectral_Magnitude: 0.08% above threshold, 99.92% at or below threshold.
+
+Objects
+  Time_RMS: 1.68% above threshold, 98.32% at or below threshold.
+  Time_Absolute_Peak: 0.15% above threshold, 99.85% at or below threshold.
+  Spectral_Energy: 1.60% above threshold, 98.40% at or below threshold.
+  Mean_Spectral_Magnitude: 3.80% above threshold, 96.20% at or below threshold.
+  Peak_Spectral_Magnitude: 0.60% above threshold, 99.40% at or below threshold.
+
+GENERATED OUTPUTS
+-------------------------------------------------------
+Candidate threshold table: Candidate_Detection_Thresholds.csv
+Person-present comparison: Person_Present_Threshold_Comparison.csv
+Recording-wise comparison: Recording_Wise_Threshold_Comparison.csv
+Distribution summary: Signal_Strength_Distribution_Summary.csv
+Control comparison histograms: 5
+Six-dataset comparison histograms: 5
+
+IMPORTANT METHODOLOGICAL NOTES
+-------------------------------------------------------
+These thresholds are preliminary statistical thresholds derived from control feature distributions.
+They are not independently verified FIUS detection thresholds.
+Feature values are examined individually at this stage.
+No final Person Detected or Person Not Detected labels are assigned in this stage.
+No feature rows or outliers are deleted.
+Control and person-present distributions may overlap.
+The 500 signals within each recording are not independent experimental repetitions.
+Threshold reliability must be reviewed at recording level before final labelling.
+Machine-learning model development will follow the labelling methodology.
+
+OUTPUT DIRECTORY
+D:\Individual_Project\Detection_Threshold_Analysis
+
+EXECUTION LOG
+D:\Individual_Project\Logs\Detection_Threshold_Analysis_Log.txt
+
+Execution Time: 7.67 seconds
