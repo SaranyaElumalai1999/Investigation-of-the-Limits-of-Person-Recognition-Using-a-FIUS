@@ -1,0 +1,64 @@
+FIUS PROJECT - STAGE 6A
+FINAL DATASET SPLIT VALIDATION REPORT
+======================================================================
+Execution date: 2026-12-21 22:31:26.033246
+
+Original recording allocation preserved.
+No recording exchanges performed.
+
+PARTITION SUMMARY
+ Partition  Total_Signals  Total_Recordings  Detected_Recordings  Not_Detected_Recordings  Detected_Signals  Not_Detected_Signals
+  Training          11500                23                   19                        4              9500                  2000
+Validation           2500                 5                    4                        1              2000                   500
+   Testing           2500                 5                    4                        1              2000                   500
+
+PARAMETER-WISE DISTRIBUTION
+  Parameter  Partition  Total_Recordings  Detected_Recordings  Not_Detected_Recordings
+   Distance   Training                 6                    6                        0
+   Distance Validation                 1                    1                        0
+   Distance    Testing                 1                    1                        0
+      Angle   Training                 5                    5                        0
+      Angle Validation                 2                    2                        0
+      Angle    Testing                 1                    1                        0
+   Velocity   Training                 3                    3                        0
+   Velocity Validation                 1                    1                        0
+   Velocity    Testing                 1                    0                        1
+    Objects   Training                 5                    5                        0
+    Objects Validation                 1                    0                        1
+    Objects    Testing                 2                    2                        0
+Empty_Space   Training                 2                    0                        2
+Empty_Space Validation                 0                    0                        0
+Empty_Space    Testing                 0                    0                        0
+Object_Only   Training                 2                    0                        2
+Object_Only Validation                 0                    0                        0
+Object_Only    Testing                 0                    0                        0
+
+GROUPED CROSS-VALIDATION
+ Fold  Training_Recordings  Validation_Recordings  Training_Positive  Training_Negative  Validation_Positive  Validation_Negative  Group_Overlap  Training_Both_Classes  Validation_Both_Classes
+    1                   17                      6               7000               1500                 2500                  500              0                   True                     True
+    2                   17                      6               7000               1500                 2500                  500              0                   True                     True
+    3                   17                      6               7000               1500                 2500                  500              0                   True                     True
+    4                   18                      5               7500               1500                 2000                  500              0                   True                     True
+
+FINAL CHECKS
+                        Check Status
+                33 recordings   PASS
+                16500 signals   PASS
+       23 training recordings   PASS
+      5 validation recordings   PASS
+         5 testing recordings   PASS
+         No recording overlap   PASS
+ All validation checks passed   PASS
+        Four grouped CV folds   PASS
+          No CV group overlap   PASS
+Both classes in every CV fold   PASS
+
+METHODOLOGICAL NOTES
+1. Recording-level splitting is maintained.
+2. Each recording contains 500 signals.
+3. Validation is used for model selection.
+4. Testing is reserved for final independent evaluation.
+5. Reference labels are provisional feature-derived labels.
+6. Validation and testing each contain one negative recording.
+
+Output folder: D:\Individual_Project\ML_Dataset_Splitting\Corrected_Split

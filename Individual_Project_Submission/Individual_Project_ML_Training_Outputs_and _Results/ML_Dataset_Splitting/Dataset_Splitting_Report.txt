@@ -1,0 +1,92 @@
+===========================================================================
+STAGE 6A – CORRECTED DATASET SPLITTING REPORT
+FIUS PERSON RECOGNITION INDIVIDUAL PROJECT
+===========================================================================
+
+Execution date: 2026-12-06 00:20:48.422422
+
+INPUT DATASET
+---------------------------------------------------------------------------
+D:\Individual_Project\ML_Preprocessing\Preprocessing_Ready_Dataset.csv
+
+RECORDING EXCHANGES
+---------------------------------------------------------------------------
+Parameter                        Moved_From Moved_From_Original_Partition                       Moved_To Moved_To_Original_Partition       Final_Training_Recording   Final_Other_Partition_Recording    Status
+  Objects Objects__signal_chair_od140_pd225                      Training Objects__signal_bag_od60_pd100                  Validation Objects__signal_bag_od60_pd100 Objects__signal_chair_od140_pd225 COMPLETED
+ Velocity         Velocity__signal_fastwalk                      Training    Velocity__signal_Mediumwalk                     Testing    Velocity__signal_Mediumwalk         Velocity__signal_fastwalk COMPLETED
+
+PARTITION SUMMARY
+---------------------------------------------------------------------------
+ Partition  Recording_Count  Signal_Count  Actual_Percentage  Detected_Recordings  Not_Detected_Recordings  Detected_Signals  Not_Detected_Signals
+  Training               23         11500          69.696970                   19                        4              9500                  2000
+Validation                5          2500          15.151515                    4                        1              2000                   500
+   Testing                5          2500          15.151515                    4                        1              2000                   500
+
+PARAMETER-WISE PARTITION DISTRIBUTION
+---------------------------------------------------------------------------
+  Parameter  Partition  Recording_Count  Detected_Recordings  Not_Detected_Recordings
+      Angle    Testing                1                    1                        0
+      Angle   Training                5                    5                        0
+      Angle Validation                2                    2                        0
+   Distance    Testing                1                    1                        0
+   Distance   Training                6                    6                        0
+   Distance Validation                1                    1                        0
+Empty_Space   Training                2                    0                        2
+Object_Only   Training                2                    0                        2
+    Objects    Testing                2                    2                        0
+    Objects   Training                5                    5                        0
+    Objects Validation                1                    0                        1
+   Velocity    Testing                1                    0                        1
+   Velocity   Training                3                    3                        0
+   Velocity Validation                1                    1                        0
+
+CLASS REPRESENTATION
+---------------------------------------------------------------------------
+ Partition Classes_Present  Both_Classes_Present Status
+  Training          [0, 1]                  True   PASS
+Validation          [0, 1]                  True   PASS
+   Testing          [0, 1]                  True   PASS
+
+RECORDING OVERLAP
+---------------------------------------------------------------------------
+            Comparison  Overlap_Count
+Training vs Validation              0
+   Training vs Testing              0
+ Validation vs Testing              0
+
+GROUPED CROSS-VALIDATION
+---------------------------------------------------------------------------
+PASS: All 4 grouped folds passed.
+
+ Fold  Training_Recordings  Validation_Recordings  Training_Signals  Validation_Signals  Group_Overlap  Both_Classes_In_Training  Both_Classes_In_Validation Status
+    1                   17                      6              8500                3000              0                      True                        True   PASS
+    2                   17                      6              8500                3000              0                      True                        True   PASS
+    3                   17                      6              8500                3000              0                      True                        True   PASS
+    4                   18                      5              9000                2500              0                      True                        True   PASS
+
+FINAL VALIDATION
+---------------------------------------------------------------------------
+                                          Check Status
+                  33 recording groups allocated   PASS
+                       16,500 signals allocated   PASS
+23 Training, 5 Validation, 5 Testing recordings   PASS
+                 Both classes in all partitions   PASS
+     All four main parameters in all partitions   PASS
+                           No recording overlap   PASS
+    All control recordings retained in Training   PASS
+           Every recording contains 500 signals   PASS
+            Labels consistent within recordings   PASS
+                    Expected class distribution   PASS
+
+METHODOLOGICAL DECISIONS
+---------------------------------------------------------------------------
+1. The existing recording allocation was preserved except for two documented recording exchanges.
+2. The two exchanges were performed within the same experimental parameters.
+3. The final allocation contains 23 Training, 5 Validation and 5 Testing recordings.
+4. All four control recordings remain in Training.
+5. All 500 signals from each recording remain in one partition.
+6. Four-fold grouped cross-validation is used because Training contains four negative recording groups.
+7. Feature scaling is performed inside model training pipelines, not during splitting.
+8. The independent Testing partition must not be used for model selection.
+9. Validation and Testing each contain only one Person Not Detected recording. Negative-class performance estimates will therefore have substantial uncertainty.
+10. Target labels are provisional feature-derived labels, not independently verified FIUS detection outcomes.

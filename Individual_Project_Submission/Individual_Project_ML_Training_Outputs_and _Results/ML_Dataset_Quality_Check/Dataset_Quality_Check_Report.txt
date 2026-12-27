@@ -1,0 +1,84 @@
+===========================================================================
+STAGE 5E – FINAL DATASET QUALITY CHECK REPORT
+FIUS PERSON RECOGNITION INDIVIDUAL PROJECT
+===========================================================================
+
+Execution date: 2026-12-21 22:29:24.326510
+
+DATASET INFORMATION
+---------------------------------------------------------------------------
+Input file: D:\Individual_Project\ML_Dataset_Preparation\Complete_Labelled_ML_Dataset.csv
+Total rows: 16500
+Total columns: 20
+Total recordings: 33
+Expected signals: 16500
+Expected features: 12
+
+DATASET-WISE RECORDING COUNTS
+---------------------------------------------------------------------------
+  Parameter  Expected_Recordings  Actual_Recordings Status
+   Distance                    8                  8   PASS
+      Angle                    8                  8   PASS
+   Velocity                    5                  5   PASS
+    Objects                    8                  8   PASS
+Empty_Space                    2                  2   PASS
+Object_Only                    2                  2   PASS
+
+EXPECTED RECORDING LABEL DISTRIBUTION
+---------------------------------------------------------------------------
+  Parameter  Expected_Detected_Recordings  Actual_Detected_Recordings  Expected_Not_Detected_Recordings  Actual_Not_Detected_Recordings Status
+   Distance                             8                           8                                 0                               0   PASS
+      Angle                             8                           8                                 0                               0   PASS
+   Velocity                             4                           4                                 1                               1   PASS
+    Objects                             7                           7                                 1                               1   PASS
+Empty_Space                             0                           0                                 2                               2   PASS
+Object_Only                             0                           0                                 2                               2   PASS
+
+SIGNAL-LEVEL LABEL DISTRIBUTION
+---------------------------------------------------------------------------
+ Target_Label  Signal_Count
+            1         13500
+            0          3000
+
+RECORDING-LEVEL LABEL DISTRIBUTION
+---------------------------------------------------------------------------
+ Target_Label  Recording_Count
+            1               27
+            0                6
+
+QUALITY CHECK RESULTS
+---------------------------------------------------------------------------
+                                Check Status                                                                Details
+                   Total signal count   PASS                                            Expected 16500, found 16500
+                Total recording count   PASS                                                  Expected 33, found 33
+                     Required columns   PASS                                                     Missing columns: 0
+           Feature numeric validation   PASS                                         Invalid feature conversions: 0
+                       Missing values   PASS                                                Total missing values: 0
+              Infinite feature values   PASS                                               Total infinite values: 0
+                 Exact duplicate rows   PASS                                           Found 0 exact duplicate rows
+         Duplicate signal identifiers   PASS                                          Found 0 duplicate identifiers
+                  Recording structure   PASS                                              Valid recordings: 33 / 33
+        Dataset-wise recording counts   PASS                  Expected recording counts checked across six datasets
+                Target label validity   PASS                                               Invalid target labels: 0
+  Text and numeric target consistency   PASS                               Mismatched text/numeric target labels: 0
+Expected recording label distribution   PASS    Updated Stage 5C recording distribution checked across six datasets
+          Recording group identifiers   PASS                                 Expected groups: 33, actual groups: 33
+                Signals per recording   PASS                        Each recording must contain exactly 500 signals
+          Constant feature diagnostic   PASS Constant features found: 0. Diagnostic only; no features were removed.
+
+Passed checks: 16
+Failed checks: 0
+
+RESULT: All implemented quality checks passed.
+
+IMPORTANT METHODOLOGICAL NOTES
+---------------------------------------------------------------------------
+The target labels are provisional labels inferred from sensor features and control recordings.
+They are not independently verified FIUS detection outcomes.
+Distance and Objects use the at-least-one-strong-evidence recording-level rule.
+Angle and Velocity retain their previously approved recording-level labels.
+Control recordings are labelled Person Not Detected.
+No features or labels were modified or removed during this stage.
+Constant features are reported for inspection and are not automatically removed.
+Signals from the same recording must remain in the same machine-learning data partition.
+Model evaluation using these labels measures agreement with the provisional labeling method and does not independently verify actual FIUS person recognition.
