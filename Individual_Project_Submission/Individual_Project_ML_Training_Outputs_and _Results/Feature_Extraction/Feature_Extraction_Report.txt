@@ -1,0 +1,114 @@
+FIUS PROJECT - OPTIMIZED FEATURE EXTRACTION REPORT
+======================================================================
+Execution Date: 2026-12-21 21:26:15
+Sampling Frequency: 1953125.0 Hz
+Waveform Samples per Signal: 50000
+Expected Signals per Recording: 500
+Processing Method: Recording-wise vectorized NumPy
+
+DATASET CONFIGURATION
+--------------------------------------------------
+Distance: Expected 8 recordings
+Angle: Expected 8 recordings
+Velocity: Expected 5 recordings
+Objects: Expected 8 recordings
+Empty_Space: Expected 2 recordings
+Object_Only: Expected 2 recordings
+Expected Total Recordings: 33
+Expected Total Signals: 16500
+
+TIME-DOMAIN FEATURES
+--------------------------------------------------
+- Time_Mean
+- Time_Standard_Deviation
+- Time_RMS
+- Time_Minimum
+- Time_Maximum
+- Time_Peak_to_Peak
+- Time_Absolute_Peak
+
+FREQUENCY-DOMAIN FEATURES
+--------------------------------------------------
+- Dominant_Frequency_Hz
+- Spectral_Energy
+- Mean_Spectral_Magnitude
+- Spectral_Centroid_Hz
+- Peak_Spectral_Magnitude
+
+PARAMETER-WISE PROCESSING RESULTS
+----------------------------------------------------------------------
+
+Distance
+  Expected Recordings: 8
+  Actual Recordings: 8
+  Valid Signals: 4000
+  Invalid Signals: 0
+  Feature Rows: 4000
+  Generated Graphs: 9
+
+Angle
+  Expected Recordings: 8
+  Actual Recordings: 8
+  Valid Signals: 4000
+  Invalid Signals: 0
+  Feature Rows: 4000
+  Generated Graphs: 9
+
+Velocity
+  Expected Recordings: 5
+  Actual Recordings: 5
+  Valid Signals: 2500
+  Invalid Signals: 0
+  Feature Rows: 2500
+  Generated Graphs: 9
+
+Objects
+  Expected Recordings: 8
+  Actual Recordings: 8
+  Valid Signals: 4000
+  Invalid Signals: 0
+  Feature Rows: 4000
+  Generated Graphs: 9
+
+Empty_Space
+  Expected Recordings: 2
+  Actual Recordings: 2
+  Valid Signals: 1000
+  Invalid Signals: 0
+  Feature Rows: 1000
+  Generated Graphs: 9
+
+Object_Only
+  Expected Recordings: 2
+  Actual Recordings: 2
+  Valid Signals: 1000
+  Invalid Signals: 0
+  Feature Rows: 1000
+  Generated Graphs: 9
+
+OVERALL RESULTS
+--------------------------------------------------
+Total Recordings: 33
+Total Valid Signals: 16500
+Total Invalid Signals: 0
+Total Feature Rows: 16500
+Features per Signal: 12
+Total CSV Columns: 16
+Total Generated Graphs: 54
+Execution Time: 324.16 seconds
+
+FEATURE CALCULATION NOTES
+--------------------------------------------------
+Time-domain standard deviation uses population standard deviation (ddof=0).
+Frequency-domain features exclude the DC (0 Hz) bin.
+Spectral energy is the sum of squared one-sided FFT magnitudes, excluding DC.
+Existing FFT data was generated without mean removal or windowing.
+This stage does not modify the existing FFT calculation.
+Feature graphs display signal-level feature distributions grouped by condition.
+These graphs do not represent machine-learning recognition performance.
+
+OUTPUT FILES
+--------------------------------------------------
+D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+D:\Individual_Project\Feature_Extraction\Feature_Visualization
+D:\Individual_Project\Logs\Feature_Extraction_Log.txt

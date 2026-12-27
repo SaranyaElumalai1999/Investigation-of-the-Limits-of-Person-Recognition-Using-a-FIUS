@@ -1,0 +1,110 @@
+FIUS PROJECT - FEATURE ANALYSIS REPORT
+======================================================================
+Execution Date: 2026-12-21 21:29:19
+Input Dataset: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+Total Recordings: 33
+Total Feature Rows: 16500
+Total Extracted Features: 12
+
+DATASET CLASSIFICATION
+-------------------------------------------------------
+MAIN EXPERIMENTAL PARAMETERS
+1. Distance
+2. Angle
+3. Velocity
+4. Objects
+
+SUPPORTING CONTROL DATASETS
+5. Empty_Space
+6. Object_Only
+
+ANALYSIS METHODS
+-------------------------------------------------------
+Descriptive statistics calculated for all 12 features.
+Statistics include mean, median, standard deviation, minimum, maximum, Q1, Q3 and IQR.
+Descriptive statistics are calculated overall and separately for each recording.
+Outlier detection uses the 1.5 x IQR method.
+Outliers are identified separately within each recording.
+Outliers are flagged but not removed from the dataset.
+Histograms use 30 bins for each feature.
+Correlation analysis uses Pearson correlation.
+
+PARAMETER-WISE RESULTS
+------------------------------------------------------------
+
+Distance
+  Dataset Role: Main Experimental Parameter
+  Recordings: 8
+  Signals: 4000
+  Histograms: 12
+  Correlation heatmaps: 1
+  Total statistical outlier flags: 1155
+
+Angle
+  Dataset Role: Main Experimental Parameter
+  Recordings: 8
+  Signals: 4000
+  Histograms: 12
+  Correlation heatmaps: 1
+  Total statistical outlier flags: 817
+
+Velocity
+  Dataset Role: Main Experimental Parameter
+  Recordings: 5
+  Signals: 2500
+  Histograms: 12
+  Correlation heatmaps: 1
+  Total statistical outlier flags: 870
+
+Objects
+  Dataset Role: Main Experimental Parameter
+  Recordings: 8
+  Signals: 4000
+  Histograms: 12
+  Correlation heatmaps: 1
+  Total statistical outlier flags: 3986
+
+Empty_Space
+  Dataset Role: Supporting Control Dataset
+  Recordings: 2
+  Signals: 1000
+  Histograms: 12
+  Correlation heatmaps: 1
+  Total statistical outlier flags: 210
+
+Object_Only
+  Dataset Role: Supporting Control Dataset
+  Recordings: 2
+  Signals: 1000
+  Histograms: 12
+  Correlation heatmaps: 1
+  Total statistical outlier flags: 494
+
+OVERALL RESULTS
+-------------------------------------------------------
+Total Main Experimental Parameters: 4
+Total Supporting Control Datasets: 2
+Total Datasets Analysed: 6
+Total Recordings: 33
+Total Signals: 16500
+Total Features: 12
+Total Histograms: 72
+Total Correlation Heatmaps: 6
+Execution Time: 35.62 seconds
+
+IMPORTANT INTERPRETATION NOTES
+-------------------------------------------------------
+Statistical outlier flags do not automatically indicate invalid measurements.
+Outliers are retained in the feature dataset.
+Feature correlation does not establish causation.
+Empty_Space and Object_Only are supporting control datasets, not additional experimental parameters.
+The control datasets contain recordings without a person and are analysed separately.
+The analyses describe extracted features and do not establish person-recognition performance.
+The 500 signals within each recording are not independent experimental repetitions.
+Machine-learning evaluation will be performed in a subsequent stage.
+
+OUTPUT DIRECTORY
+D:\Individual_Project\Feature_Analysis
+
+EXECUTION LOG
+D:\Individual_Project\Logs\Feature_Analysis_Log.txt

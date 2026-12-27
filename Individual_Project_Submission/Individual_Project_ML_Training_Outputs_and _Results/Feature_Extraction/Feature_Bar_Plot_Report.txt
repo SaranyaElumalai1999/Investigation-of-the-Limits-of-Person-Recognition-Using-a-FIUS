@@ -1,0 +1,82 @@
+FIUS PROJECT - FEATURE BAR GRAPH REPORT
+=================================================================
+Execution Date: 2026-12-21 21:27:07
+Graph Type: Bar Graph with Standard Deviation Error Bars
+
+DATASET CONFIGURATION
+--------------------------------------------------
+Distance: Expected 8 recordings
+Angle: Expected 8 recordings
+Velocity: Expected 5 recordings
+Objects: Expected 8 recordings
+Empty_Space: Expected 2 recordings
+Object_Only: Expected 2 recordings
+Expected total recordings: 33
+Expected total signals: 16500
+
+BAR GRAPH CALCULATION
+--------------------------------------------------
+Bar height represents the mean feature value.
+Error bars represent sample standard deviation (ddof=1).
+Values are calculated across signal-level features.
+Distance recordings with the same distance label are grouped together.
+Other datasets retain their recording-name condition labels.
+
+FEATURES VISUALIZED
+--------------------------------------------------
+- Time_Mean
+- Time_Standard_Deviation
+- Time_RMS
+- Time_Peak_to_Peak
+- Dominant_Frequency_Hz
+- Spectral_Energy
+- Spectral_Centroid_Hz
+- Mean_Spectral_Magnitude
+- Peak_Spectral_Magnitude
+
+PARAMETER-WISE RESULTS
+--------------------------------------------------
+
+Distance
+  Recordings: 8
+  Feature rows: 4000
+  Bar graphs generated: 9
+
+Angle
+  Recordings: 8
+  Feature rows: 4000
+  Bar graphs generated: 9
+
+Velocity
+  Recordings: 5
+  Feature rows: 2500
+  Bar graphs generated: 9
+
+Objects
+  Recordings: 8
+  Feature rows: 4000
+  Bar graphs generated: 9
+
+Empty_Space
+  Recordings: 2
+  Feature rows: 1000
+  Bar graphs generated: 9
+
+Object_Only
+  Recordings: 2
+  Feature rows: 1000
+  Bar graphs generated: 9
+
+OVERALL RESULTS
+--------------------------------------------------
+Total recordings processed: 33
+Total feature rows processed: 16500
+Total bar graphs generated: 54
+Expected bar graphs: 54
+Execution time: 19.85 seconds
+
+OUTPUT DIRECTORY
+D:\Individual_Project\Feature_Extraction\Feature_Visualization\Bar_Graphs
+
+LOG FILE
+D:\Individual_Project\Logs\Feature_Bar_Plot_Log.txt
