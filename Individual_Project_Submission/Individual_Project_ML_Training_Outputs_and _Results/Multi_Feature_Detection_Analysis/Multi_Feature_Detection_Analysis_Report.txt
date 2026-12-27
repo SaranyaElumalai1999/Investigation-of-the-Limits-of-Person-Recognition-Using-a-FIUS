@@ -1,0 +1,92 @@
+FIUS PROJECT - MULTI-FEATURE DETECTION SCORE ANALYSIS
+===========================================================================
+Execution Date: 2026-12-21 21:43:00
+Input Dataset: D:\Individual_Project\Feature_Extraction\Combined_Feature_Dataset.csv
+Total Recordings: 33
+Total Signals: 16500
+Signal-Strength Features: 5
+
+DATASET GROUPS
+-------------------------------------------------------
+Person-Present: Distance, Angle, Velocity, Objects
+Control: Empty_Space, Object_Only
+
+NORMALIZATION METHOD
+-------------------------------------------------------
+Each feature is normalized using the combined control distribution.
+Robust Z-score = (Feature Value - Control Median) / Robust Scale.
+Robust Scale = IQR / 1.349, with standard deviation fallback.
+The combined multi-feature score is the median of the five robust Z-scores.
+The combined score is a relative signal-strength measure, not a probability.
+
+CONTROL SCORE REFERENCE
+-------------------------------------------------------
+Control score median: 0.00332994
+Control score 95th percentile: 2.05306351
+Control score 99th percentile: 2.96482864
+
+DATASET-WISE RESULTS
+-------------------------------------------------------
+
+Distance (Person_Present)
+  Recordings: 8
+  Signals: 4000
+  Median multi-feature score: -0.079121
+  Mean of recording medians: -0.075998
+  Percentage above control 95th percentile: 1.57%
+
+Angle (Person_Present)
+  Recordings: 8
+  Signals: 4000
+  Median multi-feature score: 0.534758
+  Mean of recording medians: 0.536447
+  Percentage above control 95th percentile: 5.22%
+
+Velocity (Person_Present)
+  Recordings: 5
+  Signals: 2500
+  Median multi-feature score: 0.464850
+  Mean of recording medians: 0.426381
+  Percentage above control 95th percentile: 3.56%
+
+Objects (Person_Present)
+  Recordings: 8
+  Signals: 4000
+  Median multi-feature score: -0.622056
+  Mean of recording medians: -0.704292
+  Percentage above control 95th percentile: 2.75%
+
+Empty_Space (Control)
+  Recordings: 2
+  Signals: 1000
+  Median multi-feature score: 0.006164
+  Mean of recording medians: 0.039237
+  Percentage above control 95th percentile: 1.40%
+
+Object_Only (Control)
+  Recordings: 2
+  Signals: 1000
+  Median multi-feature score: -0.000810
+  Mean of recording medians: -0.664406
+  Percentage above control 95th percentile: 8.60%
+
+IMPORTANT INTERPRETATION NOTES
+-------------------------------------------------------
+A higher multi-feature score indicates stronger feature values relative to the control median.
+A lower score indicates feature values closer to or below the control reference.
+The score is exploratory and is not a confirmed FIUS detection probability.
+The five features may be correlated and therefore are not independent evidence.
+The control reference uses the available control recordings and requires further validation.
+Signals within the same recording are not independent experimental repetitions.
+Recording-wise summaries must be considered when interpreting the results.
+No final Person Detected or Person Not Detected labels are assigned in this stage.
+No data or outliers are deleted.
+Final threshold selection and label generation will be performed in the next stage.
+
+OUTPUT DIRECTORY
+D:\Individual_Project\Multi_Feature_Detection_Analysis
+
+EXECUTION LOG
+D:\Individual_Project\Logs\Multi_Feature_Detection_Analysis_Log.txt
+
+Execution Time: 2.91 seconds

@@ -1,0 +1,172 @@
+FIUS INDIVIDUAL PROJECT
+STAGE 7 - MODEL EVALUATION AND COMPARATIVE ANALYSIS
+================================================================================
+Execution date: 2026-12-21 22:45:12.454214
+
+DATASET SPLIT SUMMARY
+Training: 23 recordings; 115000 model-signal predictions
+Validation: 5 recordings; 25000 model-signal predictions
+Testing: 5 recordings; 2500 selected-model predictions
+Total unique recordings: 33
+
+SELECTED MODEL
+Logistic Regression
+
+33-RECORDING FINAL TABLE
+Dataset Split   Parameter                Recording                   Recording Group Reference Person Status           Model Used                  Model Selection Basis  Total Signals  Person Detected Signals  Person Not Detected Signals  Correct Percentage Final Person Detection Interpretation
+      Testing       Angle    signal_90degree_right      Angle__signal_90degree_right         Person Detected  Logistic Regression    Selected model; independent testing            500                      459                           41                91.8                       Person Detected
+      Testing    Distance              signal_d110             Distance__signal_d110         Person Detected  Logistic Regression    Selected model; independent testing            500                      374                          126                74.8                       Person Detected
+      Testing     Objects   signal_bag_od180_pd200   Objects__signal_bag_od180_pd200         Person Detected  Logistic Regression    Selected model; independent testing            500                       10                          490                 2.0                    Partially Detected
+      Testing     Objects  signal_chair_od80_pd140  Objects__signal_chair_od80_pd140         Person Detected  Logistic Regression    Selected model; independent testing            500                      142                          358                28.4                       Person Detected
+      Testing    Velocity          signal_fastwalk         Velocity__signal_fastwalk     Person Not Detected  Logistic Regression    Selected model; independent testing            500                      311                          189                37.8                   Person Not Detected
+     Training       Angle     signal_20degree_left       Angle__signal_20degree_left         Person Detected          Extra Trees       Out-of-fold training predictions            500                      498                            2                99.6                       Person Detected
+     Training       Angle    signal_20degree_right      Angle__signal_20degree_right         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      499                            1                99.8                       Person Detected
+     Training       Angle     signal_40degree_left       Angle__signal_40degree_left         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      500                            0               100.0                       Person Detected
+     Training       Angle     signal_60degree_left       Angle__signal_60degree_left         Person Detected          Extra Trees       Out-of-fold training predictions            500                      468                           32                93.6                       Person Detected
+     Training       Angle      signal_d100_0degree        Angle__signal_d100_0degree         Person Detected          Extra Trees       Out-of-fold training predictions            500                      499                            1                99.8                       Person Detected
+     Training    Distance              signal_d140             Distance__signal_d140         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      494                            6                98.8                       Person Detected
+     Training    Distance              signal_d180             Distance__signal_d180         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      496                            4                99.2                       Person Detected
+     Training    Distance              signal_d200             Distance__signal_d200         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      500                            0               100.0                       Person Detected
+     Training    Distance              signal_d225             Distance__signal_d225         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      499                            1                99.8                       Person Detected
+     Training    Distance               signal_d60              Distance__signal_d60         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      494                            6                98.8                       Person Detected
+     Training    Distance               signal_d80              Distance__signal_d80         Person Detected          Extra Trees       Out-of-fold training predictions            500                      494                            6                98.8                       Person Detected
+     Training Empty Space                 signal_1             Empty_Space__signal_1     Person Not Detected                  SVM       Out-of-fold training predictions            500                      392                          108                21.6                   Person Not Detected
+     Training Empty Space                 signal_2             Empty_Space__signal_2     Person Not Detected        Decision Tree       Out-of-fold training predictions            500                      429                           71                14.2                   Person Not Detected
+     Training Object Only          signal_d100_bag      Object_Only__signal_d100_bag     Person Not Detected Gaussian Naive Bayes       Out-of-fold training predictions            500                       98                          402                80.4                   Person Not Detected
+     Training Object Only        signal_d100_chair    Object_Only__signal_d100_chair     Person Not Detected Gaussian Naive Bayes       Out-of-fold training predictions            500                      343                          157                31.4                   Person Not Detected
+     Training     Objects   signal_bag_od120_pd160   Objects__signal_bag_od120_pd160         Person Detected          Extra Trees       Out-of-fold training predictions            500                      436                           64                87.2                       Person Detected
+     Training     Objects     signal_bag_od30_pd80     Objects__signal_bag_od30_pd80         Person Detected          Extra Trees       Out-of-fold training predictions            500                      500                            0               100.0                       Person Detected
+     Training     Objects    signal_bag_od60_pd100    Objects__signal_bag_od60_pd100         Person Detected          Extra Trees       Out-of-fold training predictions            500                      456                           44                91.2                       Person Detected
+     Training     Objects signal_chair_od100_pd180 Objects__signal_chair_od100_pd180         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      498                            2                99.6                       Person Detected
+     Training     Objects  signal_chair_od50_pd100  Objects__signal_chair_od50_pd100         Person Detected        Decision Tree       Out-of-fold training predictions            500                      484                           16                96.8                       Person Detected
+     Training    Velocity        signal_Mediumwalk       Velocity__signal_Mediumwalk         Person Detected          Extra Trees       Out-of-fold training predictions            500                      499                            1                99.8                       Person Detected
+     Training    Velocity           signal_jogging          Velocity__signal_jogging         Person Detected          Extra Trees       Out-of-fold training predictions            500                      500                            0               100.0                       Person Detected
+     Training    Velocity        signal_stationary       Velocity__signal_stationary         Person Detected    Gradient Boosting       Out-of-fold training predictions            500                      499                            1                99.8                       Person Detected
+   Validation       Angle    signal_40degree_right      Angle__signal_40degree_right         Person Detected          Extra Trees Validation comparison across 10 models            500                      497                            3                99.4                       Person Detected
+   Validation       Angle    signal_60degree_right      Angle__signal_60degree_right         Person Detected    Gradient Boosting Validation comparison across 10 models            500                      492                            8                98.4                       Person Detected
+   Validation    Distance               signal_d40              Distance__signal_d40         Person Detected    Gradient Boosting Validation comparison across 10 models            500                      496                            4                99.2                       Person Detected
+   Validation     Objects signal_chair_od140_pd225 Objects__signal_chair_od140_pd225     Person Not Detected  Logistic Regression Validation comparison across 10 models            500                        8                          492                98.4                   Person Not Detected
+   Validation    Velocity        signal_normalwalk       Velocity__signal_normalwalk         Person Detected    Gradient Boosting Validation comparison across 10 models            500                      500                            0               100.0                       Person Detected
+
+BEST MODEL PER PARAMETER
+Parameter               Model  Average_Recording_Correct_Percentage  Recordings_Evaluated
+    Angle   Gradient Boosting                                  98.9                     2
+ Distance   Gradient Boosting                                  99.2                     1
+  Objects Logistic Regression                                  98.4                     1
+ Velocity   Gradient Boosting                                 100.0                     1
+
+OVERALL VALIDATION MODEL PERFORMANCE
+               Model  Accuracy  Precision  Recall  F1_Score  Specificity  Balanced_Accuracy  ROC_AUC  TN  FP  FN   TP  Signals  Recordings
+ Logistic Regression    0.8860   0.995378  0.8615  0.923613        0.984            0.92275  0.92275 492   8 277 1723     2500           5
+   Gradient Boosting    0.7940   0.798793  0.9925  0.885173        0.000            0.49625  0.49625   0 500  15 1985     2500           5
+Gaussian Naive Bayes    0.7992   0.825652  0.9495  0.883256        0.198            0.57375  0.57375  99 401 101 1899     2500           5
+             XGBoost    0.7908   0.798143  0.9885  0.883181        0.000            0.49425  0.49425   0 500  23 1977     2500           5
+         Extra Trees    0.7904   0.798061  0.9880  0.882931        0.000            0.49400  0.49400   0 500  24 1976     2500           5
+                 MLP    0.7816   0.796977  0.9755  0.877248        0.006            0.49075  0.49075   3 497  49 1951     2500           5
+                 KNN    0.7728   0.794408  0.9660  0.871841        0.000            0.48300  0.48300   0 500  68 1932     2500           5
+       Random Forest    0.7696   0.793729  0.9620  0.869801        0.000            0.48100  0.48100   0 500  76 1924     2500           5
+       Decision Tree    0.7400   0.787234  0.9250  0.850575        0.000            0.46250  0.46250   0 500 150 1850     2500           5
+                 SVM    0.6808   0.772934  0.8510  0.810090        0.000            0.42550  0.42550   0 500 298 1702     2500           5
+
+PARAMETER-WISE VALIDATION MODEL PERFORMANCE
+Parameter                Model  Accuracy  Precision  Recall  F1_Score  Specificity  Balanced_Accuracy  ROC_AUC  TN  FP  FN  TP  Signals  Recordings
+    Angle        Decision Tree     0.943        1.0   0.943  0.970664          NaN              0.943      NaN   0   0  57 943     1000           2
+    Angle          Extra Trees     0.985        1.0   0.985  0.992443          NaN              0.985      NaN   0   0  15 985     1000           2
+    Angle Gaussian Naive Bayes     0.934        1.0   0.934  0.965874          NaN              0.934      NaN   0   0  66 934     1000           2
+    Angle    Gradient Boosting     0.989        1.0   0.989  0.994470          NaN              0.989      NaN   0   0  11 989     1000           2
+    Angle                  KNN     0.973        1.0   0.973  0.986315          NaN              0.973      NaN   0   0  27 973     1000           2
+    Angle  Logistic Regression     0.849        1.0   0.849  0.918334          NaN              0.849      NaN   0   0 151 849     1000           2
+    Angle                  MLP     0.978        1.0   0.978  0.988878          NaN              0.978      NaN   0   0  22 978     1000           2
+    Angle        Random Forest     0.966        1.0   0.966  0.982706          NaN              0.966      NaN   0   0  34 966     1000           2
+    Angle                  SVM     0.908        1.0   0.908  0.951782          NaN              0.908      NaN   0   0  92 908     1000           2
+    Angle              XGBoost     0.986        1.0   0.986  0.992951          NaN              0.986      NaN   0   0  14 986     1000           2
+ Distance        Decision Tree     0.870        1.0   0.870  0.930481          NaN              0.870      NaN   0   0  65 435      500           1
+ Distance          Extra Trees     0.988        1.0   0.988  0.993964          NaN              0.988      NaN   0   0   6 494      500           1
+ Distance Gaussian Naive Bayes     0.962        1.0   0.962  0.980632          NaN              0.962      NaN   0   0  19 481      500           1
+ Distance    Gradient Boosting     0.992        1.0   0.992  0.995984          NaN              0.992      NaN   0   0   4 496      500           1
+ Distance                  KNN     0.950        1.0   0.950  0.974359          NaN              0.950      NaN   0   0  25 475      500           1
+ Distance  Logistic Regression     0.838        1.0   0.838  0.911861          NaN              0.838      NaN   0   0  81 419      500           1
+ Distance                  MLP     0.960        1.0   0.960  0.979592          NaN              0.960      NaN   0   0  20 480      500           1
+ Distance        Random Forest     0.930        1.0   0.930  0.963731          NaN              0.930      NaN   0   0  35 465      500           1
+ Distance                  SVM     0.658        1.0   0.658  0.793727          NaN              0.658      NaN   0   0 171 329      500           1
+ Distance              XGBoost     0.982        1.0   0.982  0.990918          NaN              0.982      NaN   0   0   9 491      500           1
+  Objects        Decision Tree     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+  Objects          Extra Trees     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+  Objects Gaussian Naive Bayes     0.198        0.0   0.000  0.000000        0.198              0.198      NaN  99 401   0   0      500           1
+  Objects    Gradient Boosting     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+  Objects                  KNN     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+  Objects  Logistic Regression     0.984        0.0   0.000  0.000000        0.984              0.984      NaN 492   8   0   0      500           1
+  Objects                  MLP     0.006        0.0   0.000  0.000000        0.006              0.006      NaN   3 497   0   0      500           1
+  Objects        Random Forest     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+  Objects                  SVM     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+  Objects              XGBoost     0.000        0.0   0.000  0.000000        0.000              0.000      NaN   0 500   0   0      500           1
+ Velocity        Decision Tree     0.944        1.0   0.944  0.971193          NaN              0.944      NaN   0   0  28 472      500           1
+ Velocity          Extra Trees     0.994        1.0   0.994  0.996991          NaN              0.994      NaN   0   0   3 497      500           1
+ Velocity Gaussian Naive Bayes     0.968        1.0   0.968  0.983740          NaN              0.968      NaN   0   0  16 484      500           1
+ Velocity    Gradient Boosting     1.000        1.0   1.000  1.000000          NaN              1.000      NaN   0   0   0 500      500           1
+ Velocity                  KNN     0.968        1.0   0.968  0.983740          NaN              0.968      NaN   0   0  16 484      500           1
+ Velocity  Logistic Regression     0.910        1.0   0.910  0.952880          NaN              0.910      NaN   0   0  45 455      500           1
+ Velocity                  MLP     0.986        1.0   0.986  0.992951          NaN              0.986      NaN   0   0   7 493      500           1
+ Velocity        Random Forest     0.986        1.0   0.986  0.992951          NaN              0.986      NaN   0   0   7 493      500           1
+ Velocity                  SVM     0.930        1.0   0.930  0.963731          NaN              0.930      NaN   0   0  35 465      500           1
+ Velocity              XGBoost     1.000        1.0   1.000  1.000000          NaN              1.000      NaN   0   0   0 500      500           1
+
+PARAMETER SUMMARY
+Parameter  Total_Recordings  Training_Recordings  Validation_Recordings  Testing_Recordings  Person_Detected  Partially_Detected  Person_Not_Detected
+ Distance                 8                    6                      1                   1                8                   0                    0
+    Angle                 8                    5                      2                   1                8                   0                    0
+ Velocity                 5                    3                      1                   1                4                   0                    1
+  Objects                 8                    5                      1                   2                6                   1                    1
+
+METHODOLOGICAL NOTES
+1. Training recording results use out-of-fold predictions from four-fold Stratified Group Cross-Validation.
+2. Validation results compare all ten models.
+3. The 33-recording final table uses the validation-selected model for testing.
+4. The recording-wise comparison also reports all 10 trained models on the independent test set for descriptive comparison only. Testing results are not used for model selection or tuning.
+5. In the all-model recording-wise comparison, Best Model identifies the highest recording-wise accuracy for that row. For Testing, this is descriptive only; the actual model used for independent testing remains the model selected using validation.
+6. Validation is used for model selection; testing is reserved for independent evaluation.
+6. The best model per training and validation recording is selected using recording-wise correct percentage.
+7. The testing recording uses the selected model only.
+8. Best model per parameter is selected using validation recording-wise average correct percentage.
+9. Reference labels are provisional feature-derived labels.
+10. Detection interpretations are reporting categories based on reference labels and model agreement.
+11. These interpretations do not independently confirm actual FIUS person detection.
+11. Validation and testing each contain one negative recording; negative-class estimates have limited independent recording support.
+12. The combined confusion matrix aggregates individual signal predictions from all 33 recordings and displays signal counts, not recording counts. Each of the 33 recordings contributes 500 signals.
+13. The signal-level confusion matrix covers all 16,500 signals from the 33 final recordings, using the per-recording model chosen for Training and Validation and the validation-selected model for Testing.
+14. All-split accuracy graphs calculate signal-level accuracy by pooling correctly classified signals over total signals for each split and model. They use Training OOF, Validation all-model, and Testing all-model results. Testing all-model comparisons are descriptive and do not change validation-based model selection.
+15. The final interpretation distribution graph reports signal counts: each recording contributes its 500 signals to the category assigned to that recording in the final 33-recording table.
+
+OUTPUT FILES
+D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Table_33_Recordings.png
+D:\Individual_Project\Model_Evaluation\Complete_Final_Table\All_Splits_Recording_Wise_Model_Comparison.png
+D:\Individual_Project\Model_Evaluation\Confusion_Matrices\Signal_Level_Confusion_Matrix_All_33_Recordings.png
+D:\Individual_Project\Model_Evaluation\Graphs
+D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Evaluation_Results.xlsx
+
+FINAL VALIDATION
+                                        Check Status                                                                                                    Details
+              Training OOF predictions loaded   PASS                                                                              115000 rows; 11,500 per model
+                Validation predictions loaded   PASS                                                                                                 25000 rows
+          Independent test predictions loaded   PASS                                                                                                  2500 rows
+           All 10 models evaluated on testing   PASS                                                                                      25000 rows; 10 models
+                          Ten models compared   PASS                                                                                                  10 models
+                          Training recordings   PASS                                                                                              23 recordings
+                        Validation recordings   PASS                                                                                               5 recordings
+                           Testing recordings   PASS                                                                                               5 recordings
+                   All 33 recordings included   PASS                                                                                       33 unique recordings
+                 Final table contains 33 rows   PASS                                                                                                    33 rows
+   Final table has 33 unique recording groups   PASS                                                                                           33 unique groups
+       Training and validation do not overlap   PASS                                                                                               Zero overlap
+          Training and testing do not overlap   PASS                                                                                               Zero overlap
+        Validation and testing do not overlap   PASS                                                                                               Zero overlap
+         Each final recording has 500 signals   PASS                                                                                  500 signals per recording
+           Selected model is used for testing   PASS                                                                                        Logistic Regression
+               Final 33-recording PNG created   PASS         D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Table_33_Recordings.png
+      Detailed model comparison image created   PASS D:\Individual_Project\Model_Evaluation\Complete_Final_Table\All_Splits_Recording_Wise_Model_Comparison.png
+        Signal-level confusion matrix created   PASS                                                                           16,500 signal-level observations
+All-split signal-level accuracy graph created   PASS                                                           Training, Validation and Testing; all ten models
+    Final 33-recording accuracy graph created   PASS                                                                       Uses final table correct percentages
+      Graphs folder contains generated images   PASS                                                                                               36 PNG files
+                       Excel workbook created   PASS         D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Evaluation_Results.xlsx
+              Interpretation categories valid   PASS                                                                                       All categories valid

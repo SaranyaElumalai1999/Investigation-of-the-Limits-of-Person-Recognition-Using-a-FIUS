@@ -1,0 +1,50 @@
+[2026-12-21 22:41:05] ===========================================================================
+[2026-12-21 22:41:05] STAGE 7 - MODEL EVALUATION STARTED
+[2026-12-21 22:41:05] Stage 6B input: D:\Individual_Project\ML_Model_Training_Corrected
+[2026-12-21 22:41:05] Stage 7 output: D:\Individual_Project\Model_Evaluation
+[2026-12-21 22:41:05] ===========================================================================
+[2026-12-21 22:41:05] Training OOF recordings retained (including controls): 23
+[2026-12-21 22:41:05] Training OOF parameter categories: ['Angle', 'Distance', 'Empty Space', 'Object Only', 'Objects', 'Velocity']
+[2026-12-21 22:41:08] Generated testing predictions for all 10 trained models: 25000 rows
+[2026-12-21 22:41:08] Models: ['Decision Tree', 'Extra Trees', 'Gaussian Naive Bayes', 'Gradient Boosting', 'KNN', 'Logistic Regression', 'MLP', 'Random Forest', 'SVM', 'XGBoost']
+[2026-12-21 22:41:08] Selected model: Logistic Regression
+[2026-12-21 22:41:08] Training, validation and testing recording checks passed.
+[2026-12-21 22:41:08] All 33 recording groups are unique across the three splits.
+[2026-12-21 22:41:22] 33-recording final table PNG created.
+[2026-12-21 22:41:23] Signal-level confusion matrix created from all 33 recordings: 16,500 individual signals.
+[2026-12-21 22:41:33] Graphs generated from all three splits and the final 33-recording table. Total PNG images: 36
+[2026-12-21 22:45:12] STAGE 7 COMPLETED SUCCESSFULLY
+[2026-12-21 22:45:12] Unique recordings: 33
+[2026-12-21 22:45:12] Final table rows: 33
+[2026-12-21 22:45:12] Selected model: Logistic Regression
+[2026-12-21 22:45:12] Main 33-recording PNG: D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Table_33_Recordings.png
+[2026-12-21 22:45:12] Detailed comparison PNG: D:\Individual_Project\Model_Evaluation\Complete_Final_Table\All_Splits_Recording_Wise_Model_Comparison.png
+[2026-12-21 22:45:12] Signal-level confusion matrix: D:\Individual_Project\Model_Evaluation\Confusion_Matrices\Signal_Level_Confusion_Matrix_All_33_Recordings.png
+[2026-12-21 22:45:12] Graphs folder: D:\Individual_Project\Model_Evaluation\Graphs
+[2026-12-21 22:45:12] Excel workbook: D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Evaluation_Results.xlsx
+[2026-12-21 22:45:12] Report: D:\Individual_Project\Model_Evaluation\Stage_7_Evaluation_Report.txt
+[2026-12-21 22:45:12]                                         Check Status                                                                                                    Details
+              Training OOF predictions loaded   PASS                                                                              115000 rows; 11,500 per model
+                Validation predictions loaded   PASS                                                                                                 25000 rows
+          Independent test predictions loaded   PASS                                                                                                  2500 rows
+           All 10 models evaluated on testing   PASS                                                                                      25000 rows; 10 models
+                          Ten models compared   PASS                                                                                                  10 models
+                          Training recordings   PASS                                                                                              23 recordings
+                        Validation recordings   PASS                                                                                               5 recordings
+                           Testing recordings   PASS                                                                                               5 recordings
+                   All 33 recordings included   PASS                                                                                       33 unique recordings
+                 Final table contains 33 rows   PASS                                                                                                    33 rows
+   Final table has 33 unique recording groups   PASS                                                                                           33 unique groups
+       Training and validation do not overlap   PASS                                                                                               Zero overlap
+          Training and testing do not overlap   PASS                                                                                               Zero overlap
+        Validation and testing do not overlap   PASS                                                                                               Zero overlap
+         Each final recording has 500 signals   PASS                                                                                  500 signals per recording
+           Selected model is used for testing   PASS                                                                                        Logistic Regression
+               Final 33-recording PNG created   PASS         D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Table_33_Recordings.png
+      Detailed model comparison image created   PASS D:\Individual_Project\Model_Evaluation\Complete_Final_Table\All_Splits_Recording_Wise_Model_Comparison.png
+        Signal-level confusion matrix created   PASS                                                                           16,500 signal-level observations
+All-split signal-level accuracy graph created   PASS                                                           Training, Validation and Testing; all ten models
+    Final 33-recording accuracy graph created   PASS                                                                       Uses final table correct percentages
+      Graphs folder contains generated images   PASS                                                                                               36 PNG files
+                       Excel workbook created   PASS         D:\Individual_Project\Model_Evaluation\Complete_Final_Table\Complete_Final_Evaluation_Results.xlsx
+              Interpretation categories valid   PASS                                                                                       All categories valid
